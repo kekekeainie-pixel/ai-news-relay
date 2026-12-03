@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T03:22:01.303580+00:00",
- "count": 533,
+ "generated_at": "2026-12-03T08:03:37.055952+00:00",
+ "count": 545,
  "stats": [
   {
    "source": "X (自建客户端)",
-   "count": 463,
+   "count": 475,
    "note": "49 账号"
   },
   {
@@ -29,6 +29,34 @@
   }
  ],
  "items": [
+  {
+   "source": "X @OpenAI",
+   "title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:  We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithm",
+   "url": "https://x.com/OpenAI/status/2128337212819357795",
+   "ts": 1796270108,
+   "desc": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as po"
+  },
+  {
+   "source": "X @OpenAI",
+   "title": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).  Together, we've made important technical progress that will allow us to keep ou",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "ts": 1796255348,
+   "desc": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday."
+  },
+  {
+   "source": "X @OpenAI",
+   "title": "We’re expanding our partnership with @Salesforce.   The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents.   Teams can delegate work to ChatGPT and dots, respond to customers",
+   "url": "https://x.com/OpenAI/status/2128235894683648028",
+   "ts": 1796245952,
+   "desc": "We’re expanding our partnership with @Salesforce. \n\nThe enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. \n\nTeams can delegate work to ChatGPT and dots, respond to customers faster and move deals forward—all within existing Salesforce permissions and approval processes.\n\nSalesforce will also make ChatGPT Enterprise and Co"
+  },
+  {
+   "source": "X @OpenAI",
+   "title": "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock.  @AWScloud builds and operates the dedicated infrastructure. Inference stays within the customer's security perimeter, and teams can use the",
+   "url": "https://x.com/OpenAI/status/2128193948124619259",
+   "ts": 1796235951,
+   "desc": "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock.\n\n@AWScloud builds and operates the dedicated infrastructure. Inference stays within the customer's security perimeter, and teams can use the same Amazon Bedrock APIs they use in AWS Regions."
+  },
   {
    "source": "X @OpenAI",
    "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.   To help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-servic",
@@ -65,32 +93,18 @@
    "desc": "For ordinary days that feel like a movie. \n\nMake a Day Do Anything with ChatGPT. https://t.co/YBMlfbNaOb"
   },
   {
-   "source": "X @OpenAI",
-   "title": "In one run, GPT-6 Cyber helped us validate 948 Linux kernel bugs that could grant local root access and generate patches for review.  Our researchers @clintgibler and @ky1ebot share their findings and how they worked with maintainers to get fixes ups",
-   "url": "https://x.com/OpenAI/status/2125007927098699827",
-   "ts": 1795476345,
-   "desc": "In one run, GPT-6 Cyber helped us validate 948 Linux kernel bugs that could grant local root access and generate patches for review.\n\nOur researchers @clintgibler and @ky1ebot share their findings and how they worked with maintainers to get fixes upstream.\n\nRead the research: https://t.co/wFfTbqet4H"
+   "source": "X @AnthropicAI",
+   "title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:  We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithm",
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "ts": 1796267934,
+   "desc": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as po"
   },
   {
-   "source": "X @OpenAI",
-   "title": "We’re introducing Shirudo, an open-source Linux runtime allowing agents to defend systems without downtime. It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out patches. Built by",
-   "url": "https://x.com/OpenAI/status/2124980590717911527",
-   "ts": 1795469827,
-   "desc": "We’re introducing Shirudo, an open-source Linux runtime allowing agents to defend systems without downtime. It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out patches. Built by @cisco together with OpenAI.\n\nShirudo is a first step toward self-defending infrastructure that can adapt to new threats while keeping services runnin"
-  },
-  {
-   "source": "X @OpenAI",
-   "title": "Through our new program OpenWorks, we fund local AI experts to help small businesses develop the tools and skills they need to grow their own business, at no cost to them.  We invite AI experts who love teaching others and small business owners who w",
-   "url": "https://x.com/OpenAI/status/2124922133545714160",
-   "ts": 1795455890,
-   "desc": "Through our new program OpenWorks, we fund local AI experts to help small businesses develop the tools and skills they need to grow their own business, at no cost to them.\n\nWe invite AI experts who love teaching others and small business owners who want to learn to implement AI to join us at https://t.co/Z9h8Mal5X3."
-  },
-  {
-   "source": "X @OpenAI",
-   "title": "How AI is helping scientists uncover new leads for understanding and treating neurodegenerative diseases—and the brain research behind our collaboration with @perturbai_tx and @scrippsresearch: https://t.co/nqgl1lI959",
-   "url": "https://x.com/OpenAI/status/2123899406550528422",
-   "ts": 1795212053,
-   "desc": "How AI is helping scientists uncover new leads for understanding and treating neurodegenerative diseases—and the brain research behind our collaboration with @perturbai_tx and @scrippsresearch: https://t.co/nqgl1lI959"
+   "source": "X @AnthropicAI",
+   "title": "How is AI use connected to people’s wellbeing?  We ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later",
+   "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+   "ts": 1796235264,
+   "desc": "How is AI use connected to people’s wellbeing?\n\nWe ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with data on their AI use.\n\nWe found that how much people used AI didn’t say much about their wellbeing. What mattered mor"
   },
   {
    "source": "X @AnthropicAI",
@@ -205,11 +219,18 @@
    "desc": "New Anthropic research: progress on provable inference for large language models.\n\nHere, we introduce FlashProve. Building on established cryptographic techniques, FlashProve allows developers to verify whether a given response came from a given AI model. It’s substantially more efficient than prior open-source methods for doing so. \n\nThese proofs have a range of applications. They can, for instan"
   },
   {
-   "source": "X @AnthropicAI",
-   "title": "Applications are now open for the Anthropic Residency, a paid, fixed-term research program for academics, technical founders, and staff-level engineers who want to make AI safe and beneficial for everyone. No ML background is required.  Apply by Nove",
-   "url": "https://x.com/AnthropicAI/status/2117343929960112486",
-   "ts": 1793649105,
-   "desc": "Applications are now open for the Anthropic Residency, a paid, fixed-term research program for academics, technical founders, and staff-level engineers who want to make AI safe and beneficial for everyone. No ML background is required.\n\nApply by November 22: https://t.co/uhcXhKTgnO"
+   "source": "X @GoogleDeepMind",
+   "title": "RT @Google: Human DNA has 9 billion potential single-letter mutations, but finding the specific one that’s responsible for a rare disease i…",
+   "url": "https://x.com/GoogleDeepMind/status/2128281145846399263",
+   "ts": 1796256741,
+   "desc": "RT @Google: Human DNA has 9 billion potential single-letter mutations, but finding the specific one that’s responsible for a rare disease i…"
+  },
+  {
+   "source": "X @GoogleDeepMind",
+   "title": "RT @soheeyang_: Today we're introducing 🪐MultiVerse🪐 from @GoogleDeepMind, a trustworthy tool-use benchmark for real-world task delegation…",
+   "url": "https://x.com/GoogleDeepMind/status/2128087112587370863",
+   "ts": 1796210480,
+   "desc": "RT @soheeyang_: Today we're introducing 🪐MultiVerse🪐 from @GoogleDeepMind, a trustworthy tool-use benchmark for real-world task delegation…"
   },
   {
    "source": "X @GoogleDeepMind",
@@ -507,6 +528,20 @@
   },
   {
    "source": "X @MistralAI",
+   "title": "GLM-5.4 is available on Mistral Cloud. Day 0. Congrats to the team at https://t.co/DzXDHE1YcP on the launch!  This is the first model built on https://t.co/DzXDHE1YcP's Loop Transformer architecture, which adds reasoning depth without adding paramete",
+   "url": "https://x.com/MistralAI/status/2128172448981885077",
+   "ts": 1796230826,
+   "desc": "GLM-5.4 is available on Mistral Cloud. Day 0.\nCongrats to the team at https://t.co/DzXDHE1YcP on the launch!\n\nThis is the first model built on https://t.co/DzXDHE1YcP's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.\n\nHead over to https://t.co/7KkaApPhF6 to try it"
+  },
+  {
+   "source": "X @MistralAI",
+   "title": "RT @megaconfidence: .@MistralAI apps just dropped!  Ship fullstack apps for humans and agents in 4 commands. So many other goodies included…",
+   "url": "https://x.com/MistralAI/status/2128156146858901621",
+   "ts": 1796226939,
+   "desc": "RT @megaconfidence: .@MistralAI apps just dropped!\n\nShip fullstack apps for humans and agents in 4 commands. So many other goodies included…"
+  },
+  {
+   "source": "X @MistralAI",
    "title": "Voxtral Small 24B ranks #1 among open-source models on Voice Arena's Entity Benchmark, leading on names, emails and digits. 🥇",
    "url": "https://x.com/MistralAI/status/2127701393465311549",
    "ts": 1796118517,
@@ -567,6 +602,34 @@
    "url": "https://x.com/MistralAI/status/2123339999244636509",
    "ts": 1795078680,
    "desc": "We’re teaming up with @ClickHouseDB for a special one-day hackathon in Paris!\n\nCome build with Le Chonk, Timestral, ClickHouse, and Langfuse\n\n📅 Saturday, Dec 5\n\n📍 Paris\n\nRSVP required: https://t.co/DPFzAjKm8u"
+  },
+  {
+   "source": "X @huggingface",
+   "title": "RT @WIRED: Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free…",
+   "url": "https://x.com/huggingface/status/2128191310104252513",
+   "ts": 1796235322,
+   "desc": "RT @WIRED: Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free…"
+  },
+  {
+   "source": "X @huggingface",
+   "title": "RT @atomic_chat_hq: We post-trained Inkling 2 Mini to run Hermes Agent locally 33% more efficiently 🔥  On the SWE-bench Verified tasks both…",
+   "url": "https://x.com/huggingface/status/2128122214872395979",
+   "ts": 1796218849,
+   "desc": "RT @atomic_chat_hq: We post-trained Inkling 2 Mini to run Hermes Agent locally 33% more efficiently 🔥\n\nOn the SWE-bench Verified tasks both…"
+  },
+  {
+   "source": "X @huggingface",
+   "title": "RT @adithya_s_k: We are open sourcing the largest set of RL environments and data for computer use in graphic design, with 3,000+ hours of…",
+   "url": "https://x.com/huggingface/status/2128059565254054209",
+   "ts": 1796203912,
+   "desc": "RT @adithya_s_k: We are open sourcing the largest set of RL environments and data for computer use in graphic design, with 3,000+ hours of…"
+  },
+  {
+   "source": "X @huggingface",
+   "title": "RT @SergioPaniego: on-policy distillation for agents is now in TRL!  a small agent practices in the same environments you use for RL, and a…",
+   "url": "https://x.com/huggingface/status/2128045481821684114",
+   "ts": 1796200554,
+   "desc": "RT @SergioPaniego: on-policy distillation for agents is now in TRL!\n\na small agent practices in the same environments you use for RL, and a…"
   },
   {
    "source": "X @huggingface",
@@ -681,32 +744,32 @@
    "desc": "RT @vanstriendaniel: Introducing ocr-decision-0.8b: an Apache-2.0 decision model for document &amp; OCR pipelines (~22 ms/page, zero generated…"
   },
   {
-   "source": "X @huggingface",
-   "title": "RT @whitecircle: Excited to announce that @huggingface is joining the largest post-training competition ever!  Sign up now at https://t.co/…",
-   "url": "https://x.com/huggingface/status/2127442260036091985",
-   "ts": 1796056735,
-   "desc": "RT @whitecircle: Excited to announce that @huggingface is joining the largest post-training competition ever!\n\nSign up now at https://t.co/…"
+   "source": "X @NousResearch",
+   "title": "RT @theemozilla: I'll be on the GTC DC livestream tomorrow (Dec. 3) around ~9:45 AM ET showing off some cool new sandboxing stuff coming to…",
+   "url": "https://x.com/NousResearch/status/2128337348232728596",
+   "ts": 1796270141,
+   "desc": "RT @theemozilla: I'll be on the GTC DC livestream tomorrow (Dec. 3) around ~9:45 AM ET showing off some cool new sandboxing stuff coming to…"
   },
   {
-   "source": "X @huggingface",
-   "title": "RT @jundotkim: oMLX 0.8.4 is out! Inkling 2 Mini got much faster and gets LoopCD decoding, and DeepSeek V4.1 decodes faster with several re…",
-   "url": "https://x.com/huggingface/status/2127442113616834877",
-   "ts": 1796056700,
-   "desc": "RT @jundotkim: oMLX 0.8.4 is out!\nInkling 2 Mini got much faster and gets LoopCD decoding, and DeepSeek V4.1 decodes faster with several re…"
+   "source": "X @NousResearch",
+   "title": "RT @yaboilyrical: https://t.co/1jN1cwAwkv",
+   "url": "https://x.com/NousResearch/status/2128244515672588298",
+   "ts": 1796248008,
+   "desc": "RT @yaboilyrical: https://t.co/1jN1cwAwkv"
   },
   {
-   "source": "X @huggingface",
-   "title": "RT @BaldassarreFe: Very excited to announce Mistral Multimodal Embed (Clipstral): a 1.2B model that embeds images, videos and text into one…",
-   "url": "https://x.com/huggingface/status/2127442090434994237",
-   "ts": 1796056694,
-   "desc": "RT @BaldassarreFe: Very excited to announce Mistral Multimodal Embed (Clipstral): a 1.2B model that embeds images, videos and text into one…"
+   "source": "X @NousResearch",
+   "title": "Our Discord is the best place to get sneak peeks and make your feedback heard!  Join us and 150,000 likeminded community members at https://t.co/t6H2MT8imz https://t.co/4yIEcHLGgw",
+   "url": "https://x.com/NousResearch/status/2128188146151989700",
+   "ts": 1796234568,
+   "desc": "Our Discord is the best place to get sneak peeks and make your feedback heard!\n\nJoin us and 150,000 likeminded community members at https://t.co/t6H2MT8imz https://t.co/4yIEcHLGgw"
   },
   {
-   "source": "X @huggingface",
-   "title": "RT @EmmaScharfmann: If you're pretraining a foundation model on brain data, two new fMRI datasets landed on @huggingface last week, both bu…",
-   "url": "https://x.com/huggingface/status/2127442060714316178",
-   "ts": 1796056687,
-   "desc": "RT @EmmaScharfmann: If you're pretraining a foundation model on brain data, two new fMRI datasets landed on @huggingface last week, both bu…"
+   "source": "X @NousResearch",
+   "title": "RT @Teknium: You can now access the Ergo model in Hermes Agent through Nous Portal and OpenRouter providers.  Enjoy! https://t.co/Evtjlhmy6B",
+   "url": "https://x.com/NousResearch/status/2128031436645294547",
+   "ts": 1796197206,
+   "desc": "RT @Teknium: You can now access the Ergo model in Hermes Agent through Nous Portal and OpenRouter providers.\n\nEnjoy! https://t.co/Evtjlhmy6B"
   },
   {
    "source": "X @NousResearch",
@@ -1123,6 +1186,41 @@
   },
   {
    "source": "X @Zai_org",
+   "title": "RT @arena: Real-world results are in: GLM-5.4 (Max) by @Zai_org just landed in the Code Arena: WebDev with 1692 pts. It is #15 overall, and…",
+   "url": "https://x.com/Zai_org/status/2128340590618398754",
+   "ts": 1796270914,
+   "desc": "RT @arena: Real-world results are in: GLM-5.4 (Max) by @Zai_org just landed in the Code Arena: WebDev with 1692 pts. It is #15 overall, and…"
+  },
+  {
+   "source": "X @Zai_org",
+   "title": "RT @ZaiforBusiness: GLM-5.4 has arrived on Modal, starting with Day 0.  Our latest flagship model is now in the hands of builders worldwide…",
+   "url": "https://x.com/Zai_org/status/2128324107435438210",
+   "ts": 1796266984,
+   "desc": "RT @ZaiforBusiness: GLM-5.4 has arrived on Modal, starting with Day 0.\n\nOur latest flagship model is now in the hands of builders worldwide…"
+  },
+  {
+   "source": "X @Zai_org",
+   "title": "RT @ZaiforBusiness: GLM-5.4 meets Snowflake.  Our latest flagship model is available from Day 0 in @Snowflake Cortex AI, so enterprises can…",
+   "url": "https://x.com/Zai_org/status/2128160683418108043",
+   "ts": 1796228020,
+   "desc": "RT @ZaiforBusiness: GLM-5.4 meets Snowflake.\n\nOur latest flagship model is available from Day 0 in @Snowflake Cortex AI, so enterprises can…"
+  },
+  {
+   "source": "X @Zai_org",
+   "title": "RT @ZaiforBusiness: GLM-5.4 is now available on Databricks.  We are excited to have @databricks  with us for the Day 0 launch. Thanks for b…",
+   "url": "https://x.com/Zai_org/status/2128160433530171768",
+   "ts": 1796227961,
+   "desc": "RT @ZaiforBusiness: GLM-5.4 is now available on Databricks.\n\nWe are excited to have @databricks  with us for the Day 0 launch.\nThanks for b…"
+  },
+  {
+   "source": "X @Zai_org",
+   "title": "GLM-5.4 API is now available on https://t.co/w8mHB85z4n API Platform (https://t.co/k4QSEnQMuf) and across partner ecosystems.  Stronger performance with the Loop Transformer architecture. Pricing remains the same as GLM-5.3. https://t.co/fG94dAEeXt",
+   "url": "https://x.com/Zai_org/status/2127978422441767192",
+   "ts": 1796184566,
+   "desc": "GLM-5.4 API is now available on https://t.co/w8mHB85z4n API Platform (https://t.co/k4QSEnQMuf) and across partner ecosystems.\n\nStronger performance with the Loop Transformer architecture. Pricing remains the same as GLM-5.3. https://t.co/fG94dAEeXt"
+  },
+  {
+   "source": "X @Zai_org",
    "title": "Introducing GLM-5.4: Generalized Coding with Our First Loop Transformer.  - Loops existing layers in the GLM-5 base model for deeper reasoning - Pushes beyond traditional coding to video, games, 3D shaders, and CAD modeling - Adds vision capabilities",
    "url": "https://x.com/Zai_org/status/2124811995912286352",
    "ts": 1795429631,
@@ -1220,39 +1318,25 @@
    "desc": "RT @zcode_ai: In response to the ZCode product security issues reported by the community, we have completed the necessary remediation and s…"
   },
   {
-   "source": "X @Zai_org",
-   "title": "RT @jietang: Two weeks.  That's how long it took to go from GLM-5.3-Flash's first run on domestic accelerators to serving all of its produc…",
-   "url": "https://x.com/Zai_org/status/2100482396676112856",
-   "ts": 1789629003,
-   "desc": "RT @jietang: Two weeks.\n\nThat's how long it took to go from GLM-5.3-Flash's first run on domestic accelerators to serving all of its produc…"
+   "source": "X @Baidu_Inc",
+   "title": "We loved seeing so many of you at our first Apollo Go event in Jumeirah, Dubai!  Throughout the weekend, riders sat back, enjoyed an autonomous ride and experienced our technology firsthand.   Thank you to everyone who joined us!  And as the UAE cele",
+   "url": "https://x.com/Baidu_Inc/status/2128155167187259837",
+   "ts": 1796226705,
+   "desc": "We loved seeing so many of you at our first Apollo Go event in Jumeirah, Dubai!\n\nThroughout the weekend, riders sat back, enjoyed an autonomous ride and experienced our technology firsthand. \n\nThank you to everyone who joined us!\n\nAnd as the UAE celebrates National Day, our vehicles in Dubai are joining in with a little extra flair. Keep an eye out for them on the road 🇦🇪 @ApolloGo_UAE"
   },
   {
-   "source": "X @Zai_org",
-   "title": "We’re sharing how GLM-5.3 helped build and optimize the inference infrastructure serving GLM-5.3-Flash.  The system went from its first successful run to production readiness in less than two weeks, with end-to-end throughput tripling relative to the",
-   "url": "https://x.com/Zai_org/status/2100481236364079277",
-   "ts": 1789628726,
-   "desc": "We’re sharing how GLM-5.3 helped build and optimize the inference infrastructure serving GLM-5.3-Flash.\n\nThe system went from its first successful run to production readiness in less than two weeks, with end-to-end throughput tripling relative to the initial baseline.\n\nThe key was dense feedback: local correctness tests, execution traces, microbenchmarks, and end-to-end measurements that enabled t"
+   "source": "X @Baidu_Inc",
+   "title": "AI is the new electricity, and intelligent organizations are its new factories ⚡  In our November AI Pulse, we look back at everything from Baidu World 2026 to the APEC CEO Summit, unpacking how organizations can evolve in the AI era and why applicat",
+   "url": "https://x.com/Baidu_Inc/status/2128142177582952939",
+   "ts": 1796223608,
+   "desc": "AI is the new electricity, and intelligent organizations are its new factories ⚡\n\nIn our November AI Pulse, we look back at everything from Baidu World 2026 to the APEC CEO Summit, unpacking how organizations can evolve in the AI era and why applications are key to realizing AI's value.\n\nAnd there's more, including our new full-stack AI lineup and Apollo Go's growing footprint.\n\nRead it here ↓"
   },
   {
-   "source": "X @Zai_org",
-   "title": "RT @CarolGLMs: AI is global. The next phase of AI adoption will be shaped by local infrastructure, local expertise, and strong ecosystem pa…",
-   "url": "https://x.com/Zai_org/status/2097713872975057106",
-   "ts": 1788968935,
-   "desc": "RT @CarolGLMs: AI is global. The next phase of AI adoption will be shaped by local infrastructure, local expertise, and strong ecosystem pa…"
-  },
-  {
-   "source": "X @Zai_org",
-   "title": "RT @ZixuanLi_: Highly recommend this pricing chart and site by @Fei2411. It compares subscription and coding-plan unit prices, then rebuild…",
-   "url": "https://x.com/Zai_org/status/2097713560524615705",
-   "ts": 1788968861,
-   "desc": "RT @ZixuanLi_: Highly recommend this pricing chart and site by @Fei2411. It compares subscription and coding-plan unit prices, then rebuild…"
-  },
-  {
-   "source": "X @Zai_org",
-   "title": "RT @ZixuanLi_: Can't believe four GLM-5.3-Flash events are running now:  1. ZCode + GLM Coding Plan Unlimited, 8AM–6PM PT daily  2. Other a…",
-   "url": "https://x.com/Zai_org/status/2095904174076547309",
-   "ts": 1788537469,
-   "desc": "RT @ZixuanLi_: Can't believe four GLM-5.3-Flash events are running now:\n\n1. ZCode + GLM Coding Plan\nUnlimited, 8AM–6PM PT daily\n\n2. Other a…"
+   "source": "X @Baidu_Inc",
+   "title": "Thanks for testing it out, @ajaypv4! Great to see ERNIE Unlimited SVG in action across so many different scenarios.",
+   "url": "https://x.com/Baidu_Inc/status/2128069460477321269",
+   "ts": 1796206271,
+   "desc": "Thanks for testing it out, @ajaypv4! Great to see ERNIE Unlimited SVG in action across so many different scenarios."
   },
   {
    "source": "X @Baidu_Inc",
@@ -1346,18 +1430,11 @@
    "desc": "Apollo Go continues to bring autonomous mobility to more riders, with a global footprint spanning 30 cities.\n\nWe're building on that reach to make our service more convenient and accessible, while scaling operations efficiently and sustainably for long-term growth. $BIDU https://t.co/gnZOQtzM0G"
   },
   {
-   "source": "X @Baidu_Inc",
-   "title": "Our AI-first strategy is delivering tangible results. In Q3 2026, Baidu Core AI-powered Business accounted for 53% of Baidu General Business revenue, reflecting AI's growing role in our business.  AI Cloud Infra is a key part of that progress. With r",
-   "url": "https://x.com/Baidu_Inc/status/2122337345621950676",
-   "ts": 1794839628,
-   "desc": "Our AI-first strategy is delivering tangible results. In Q3 2026, Baidu Core AI-powered Business accounted for 53% of Baidu General Business revenue, reflecting AI's growing role in our business.\n\nAI Cloud Infra is a key part of that progress. With revenue up 94% YoY and a growing contribution to both revenue and profit, it’s becoming a new growth engine for Baidu. $BIDU"
-  },
-  {
-   "source": "X @Baidu_Inc",
-   "title": "https://t.co/cc0YjU6FcA",
-   "url": "https://x.com/Baidu_Inc/status/2122257607779848704",
-   "ts": 1794820617,
-   "desc": "https://t.co/cc0YjU6FcA"
+   "source": "X @TencentHunyuan",
+   "title": "🥇HyFF just hit #1 overall & #1 fastest Molecular Dynamics (MD) on Matbench Discovery!  Built by Hyra 2.0: - Mat-Pro-V1.5: #1, 13x+ faster MD than top-4 peers - Mat-Flash-V1.5: fastest MD, 40 min on 1 GPU  Leaderboard: https://t.co/Ui55cbgu0y Code & w",
+   "url": "https://x.com/TencentHunyuan/status/2128076858965229696",
+   "ts": 1796208035,
+   "desc": "🥇HyFF just hit #1 overall & #1 fastest Molecular Dynamics (MD) on Matbench Discovery!\n\nBuilt by Hyra 2.0:\n- Mat-Pro-V1.5: #1, 13x+ faster MD than top-4 peers\n- Mat-Flash-V1.5: fastest MD, 40 min on 1 GPU\n\nLeaderboard: https://t.co/Ui55cbgu0y\nCode & weights: https://t.co/H8Iuh15C9Y"
   },
   {
    "source": "X @TencentHunyuan",
@@ -1458,11 +1535,11 @@
    "desc": "RT @ModelScope2022: Hy4 is now open-weight. Tencent’s multimodal flagship has a 770B language backbone with 49B active per token, a 1M-toke…"
   },
   {
-   "source": "X @TencentHunyuan",
-   "title": "RT @himanshustwts: Hy4 weights are out!  Very interesting from Tencent (and other Chinese labs recently) how they have been extremely focus…",
-   "url": "https://x.com/TencentHunyuan/status/2123753734111142324",
-   "ts": 1795177322,
-   "desc": "RT @himanshustwts: Hy4 weights are out!\n\nVery interesting from Tencent (and other Chinese labs recently) how they have been extremely focus…"
+   "source": "X @cursor_ai",
+   "title": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).    We are committed to supporting a variety of third-party models so you can choose what to use. https://t.co/Aqw4bo6SsS",
+   "url": "https://x.com/build/status/2128274521883054094",
+   "ts": 1796255162,
+   "desc": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).  \n\nWe are committed to supporting a variety of third-party models so you can choose what to use. https://t.co/Aqw4bo6SsS"
   },
   {
    "source": "X @cursor_ai",
@@ -1479,11 +1556,11 @@
    "desc": "We identified a security incident affecting a modified Claude Code VS Code extension accessed through our Cursor IDE extension marketplace, impacting at most 5,000 users. This malicious version of the extension was not developed by Anthropic. It does not impact other extensions downloaded from the https://t.co/sJRGX5jLXW, Grok Bot, Grok or our other SpaceXSI products.\n\nIn response, we took down ou"
   },
   {
-   "source": "X @cursor_ai",
-   "title": "DeepSeek V4.1 Flash is now available in Cursor!  Every effort level sits on the CursorBench cost frontier: from $0.60 to $0.98 per task, no model scores higher.  Turn it on in Cursor Settings &gt; Models. https://t.co/QNQmJpaOa0",
-   "url": "https://x.com/build/status/2114839997568405608",
-   "ts": 1793052121,
-   "desc": "DeepSeek V4.1 Flash is now available in Cursor!\n\nEvery effort level sits on the CursorBench cost frontier: from $0.60 to $0.98 per task, no model scores higher.\n\nTurn it on in Cursor Settings &gt; Models. https://t.co/QNQmJpaOa0"
+   "source": "X @opencode",
+   "title": "RT @kitlangton: infinite intelligence in your pocket. https://t.co/oKN3YC0wAd",
+   "url": "https://x.com/opencode/status/2128187842023362955",
+   "ts": 1796234496,
+   "desc": "RT @kitlangton: infinite intelligence in your pocket. https://t.co/oKN3YC0wAd"
   },
   {
    "source": "X @opencode",
@@ -1556,11 +1633,32 @@
    "desc": "oh we never posted Gemini 4 Neon is available in OpenCode Console\n\nit's become our team's default model over the last week"
   },
   {
-   "source": "X @opencode",
-   "title": "HungerG (stealth model) is free for OpenCode Go subscribers this week  1M context Multi-modal No training on data",
-   "url": "https://x.com/opencode/status/2125062647846694979",
-   "ts": 1795489391,
-   "desc": "HungerG (stealth model) is free for OpenCode Go subscribers this week\n\n1M context\nMulti-modal\nNo training on data"
+   "source": "X @commandcodeai",
+   "title": "yet another exciting new open model launching soon!!",
+   "url": "https://x.com/CommandCodeAI/status/2128293461912900040",
+   "ts": 1796259677,
+   "desc": "yet another exciting new open model launching soon!!"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: Amazon Ergo is now live in Command Code.  Looks like a new leading US frontier open weight model by Amazon.  - 1M token…",
+   "url": "https://x.com/CommandCodeAI/status/2128146504431145377",
+   "ts": 1796224640,
+   "desc": "RT @CommandCodeAI: Amazon Ergo is now live in Command Code.\n\nLooks like a new leading US frontier open weight model by Amazon.\n\n- 1M token…"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: GLM-5.4 is now live in Command Code GOAT.  - 1M token context, 128K output - Multimodal (text, image, video) - Best at l…",
+   "url": "https://x.com/CommandCodeAI/status/2128146476127899984",
+   "ts": 1796224633,
+   "desc": "RT @CommandCodeAI: GLM-5.4 is now live in Command Code GOAT.\n\n- 1M token context, 128K output\n- Multimodal (text, image, video)\n- Best at l…"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "GLM-5.4 is now live in Command Code GOAT.  - 1M token context, 128K output - Multimodal (text, image, video) - Best at long-context code &amp; agentic work  Available on GOAT and above + MOAT members.",
+   "url": "https://x.com/CommandCodeAI/status/2127998521848852721",
+   "ts": 1796189358,
+   "desc": "GLM-5.4 is now live in Command Code GOAT.\n\n- 1M token context, 128K output\n- Multimodal (text, image, video)\n- Best at long-context code &amp; agentic work\n\nAvailable on GOAT and above + MOAT members."
   },
   {
    "source": "X @commandcodeai",
@@ -1605,172 +1703,151 @@
    "desc": "RT @CommandCodeAI: Figma MCP now officially supports Command Code.\n\nWe're also shipping two new /design modes: 𝚜𝚝𝚢𝚕𝚎 and 𝚟𝚊𝚛𝚒𝚊𝚗𝚝𝚜.\n\n/𝚍𝚎𝚜𝚒𝚐𝚗…"
   },
   {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: DeepSeek V4.1 Flash vs GLM 5.3 Flash vs Kimi K3.1 Pro",
-   "url": "https://x.com/CommandCodeAI/status/2126706805195903364",
-   "ts": 1795881389,
-   "desc": "RT @CommandCodeAI: DeepSeek V4.1 Flash vs GLM 5.3 Flash vs Kimi K3.1 Pro"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: ▼ GLM-5.3 Flash: 70% off ▼ GLM-5.3: 65% off ▼ DeepSeek V4.1 Flash: 60% off ▼ Kimi K3: 40% off  Now available for MOAT me…",
-   "url": "https://x.com/CommandCodeAI/status/2126706775043002383",
-   "ts": 1795881382,
-   "desc": "RT @CommandCodeAI: ▼ GLM-5.3 Flash: 70% off\n▼ GLM-5.3: 65% off\n▼ DeepSeek V4.1 Flash: 60% off\n▼ Kimi K3: 40% off\n\nNow available for MOAT me…"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: Exciting new open model launching soon!!",
-   "url": "https://x.com/CommandCodeAI/status/2126706752234442899",
-   "ts": 1795881376,
-   "desc": "RT @CommandCodeAI: Exciting new open model launching soon!!"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: Introducing MOAT 🗿  MOAT is the Costco of AI tokens.  Pay $5/month. Get 100+ open models of the highest quality at whole…",
-   "url": "https://x.com/CommandCodeAI/status/2126706701474865457",
-   "ts": 1795881364,
-   "desc": "RT @CommandCodeAI: Introducing MOAT 🗿\n\nMOAT is the Costco of AI tokens.\n\nPay $5/month. Get 100+ open models of the highest quality at whole…"
+   "source": "X @elonmusk",
+   "title": "RT @XFreeze: Elon Musk on the mysteries of dark matter, dark energy and the absence of extraterrestrial life, and how they might relate to…",
+   "url": "https://x.com/elonmusk/status/2128393219398341080",
+   "ts": 1796283461,
+   "desc": "RT @XFreeze: Elon Musk on the mysteries of dark matter, dark energy and the absence of extraterrestrial life, and how they might relate to…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @Tesla_Megapack: Megapack 3 is rolling off the line at our newest Megafactory in Brookshire, Texas  The facility is designed to produce…",
-   "url": "https://x.com/elonmusk/status/2127955576655327475",
-   "ts": 1796179119,
-   "desc": "RT @Tesla_Megapack: Megapack 3 is rolling off the line at our newest Megafactory in Brookshire, Texas\n\nThe facility is designed to produce…"
+   "title": "RT @robotaxi: Howdy Dallas  Cybercab has arrived in your city",
+   "url": "https://x.com/elonmusk/status/2128392145107124261",
+   "ts": 1796283205,
+   "desc": "RT @robotaxi: Howdy Dallas\n\nCybercab has arrived in your city"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @JoeJustice: I’ve worked in Microsoft, Amazon, Toyota and Tesla. I have never observed a more ethical company inside than Tesla.",
-   "url": "https://x.com/elonmusk/status/2127951726770790579",
-   "ts": 1796178201,
-   "desc": "RT @JoeJustice: I’ve worked in Microsoft, Amazon, Toyota and Tesla. I have never observed a more ethical company inside than Tesla."
+   "title": "Welcome to the singularity",
+   "url": "https://x.com/elonmusk/status/2128390246526259502",
+   "ts": 1796282753,
+   "desc": "Welcome to the singularity"
   },
   {
    "source": "X @elonmusk",
-   "title": "https://t.co/cROhzDmvPU",
-   "url": "https://x.com/elonmusk/status/2127951277493760460",
-   "ts": 1796178094,
-   "desc": "https://t.co/cROhzDmvPU"
+   "title": "RT @JoeRoganRecaps: Joe Rogan just sat down with female political commentator Helen Andrews who exposes how the rise of women in power is w…",
+   "url": "https://x.com/elonmusk/status/2128386567278657830",
+   "ts": 1796281875,
+   "desc": "RT @JoeRoganRecaps: Joe Rogan just sat down with female political commentator Helen Andrews who exposes how the rise of women in power is w…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @DavidSHolz: playing alongside ai for the new Diablo season, pretty fun, I'm tefsorc lol",
-   "url": "https://x.com/elonmusk/status/2127948616639873382",
-   "ts": 1796177460,
-   "desc": "RT @DavidSHolz: playing alongside ai for the new Diablo season, pretty fun, I'm tefsorc lol"
+   "title": "Starlink helps rescue people in Kazakhstan",
+   "url": "https://x.com/elonmusk/status/2128383114523123984",
+   "ts": 1796281052,
+   "desc": "Starlink helps rescue people in Kazakhstan"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @djseo: Apply to lead the manufacturing team as we scale production to serve &gt;10,000 people on our waiting list and many millions with T…",
-   "url": "https://x.com/elonmusk/status/2127942439344521689",
-   "ts": 1796175987,
-   "desc": "RT @djseo: Apply to lead the manufacturing team as we scale production to serve &gt;10,000 people on our waiting list and many millions with T…"
+   "title": "RT @DimaZeniuk: This is how people in Japan show their gratitude to SpaceX and Starlink 🇯🇵🙏 https://t.co/cRFDhDc0Rw",
+   "url": "https://x.com/elonmusk/status/2128382293064433748",
+   "ts": 1796280856,
+   "desc": "RT @DimaZeniuk: This is how people in Japan show their gratitude to SpaceX and Starlink 🇯🇵🙏 https://t.co/cRFDhDc0Rw"
   },
   {
    "source": "X @elonmusk",
-   "title": "Congrats Tesla Fremont team!",
-   "url": "https://x.com/elonmusk/status/2127934970455117895",
-   "ts": 1796174206,
-   "desc": "Congrats Tesla Fremont team!"
+   "title": "RT @SpaceX: @Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis01 そして日本のみなさんも @LiaqN_ , @Captain_Shota , @Reyekun ありがとうございま…",
+   "url": "https://x.com/elonmusk/status/2128382250924274053",
+   "ts": 1796280846,
+   "desc": "RT @SpaceX: @Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis01 そして日本のみなさんも @LiaqN_ , @Captain_Shota , @Reyekun ありがとうございま…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @TeslaSI: Groktimus is a real-time computer use model jointly developed by the SpaceXSI &lt;&gt; Tesla SI teams.   This model takes in real-ti…",
-   "url": "https://x.com/elonmusk/status/2127925169654317259",
-   "ts": 1796171870,
-   "desc": "RT @TeslaSI: Groktimus is a real-time computer use model jointly developed by the SpaceXSI &lt;&gt; Tesla SI teams. \n\nThis model takes in real-ti…"
+   "title": "RT @cb_doge: BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructu…",
+   "url": "https://x.com/elonmusk/status/2128382060574179372",
+   "ts": 1796280801,
+   "desc": "RT @cb_doge: BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructu…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @cb_doge: Qualcomm CEO Cristiano Amon on partnership with @SpaceX  “I'm super excited about this partnership. I love this partnership wi…",
-   "url": "https://x.com/elonmusk/status/2127925086149918838",
-   "ts": 1796171850,
-   "desc": "RT @cb_doge: Qualcomm CEO Cristiano Amon on partnership with @SpaceX\n\n“I'm super excited about this partnership. I love this partnership wi…"
+   "title": "Neuralink story",
+   "url": "https://x.com/elonmusk/status/2128381821033279951",
+   "ts": 1796280744,
+   "desc": "Neuralink story"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @FutureJurvetson: 🛰  Kyber Galaxy — when SpaceX &amp; NVIDIA engineers collaborate  The NVL72 space edition: • Cut size and weight 3x • High…",
-   "url": "https://x.com/elonmusk/status/2127884295981412595",
-   "ts": 1796162124,
-   "desc": "RT @FutureJurvetson: 🛰  Kyber Galaxy — when SpaceX &amp; NVIDIA engineers collaborate\n\nThe NVL72 space edition:\n• Cut size and weight 3x\n• High…"
+   "title": "First Neuralink Blindsight implant coming soon",
+   "url": "https://x.com/elonmusk/status/2128377390011191429",
+   "ts": 1796279687,
+   "desc": "First Neuralink Blindsight implant coming soon"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @cb_doge: BREAKING: NVIDIA VP Ian Buck unveils Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in sp…",
-   "url": "https://x.com/elonmusk/status/2127884148371276265",
-   "ts": 1796162089,
-   "desc": "RT @cb_doge: BREAKING: NVIDIA VP Ian Buck unveils Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in sp…"
+   "title": "RT @VitalikButerin: We've all gone too far in letting scifi normalize stuff like \"if aliens came of course the government should hide it, o…",
+   "url": "https://x.com/elonmusk/status/2128376934807597223",
+   "ts": 1796279579,
+   "desc": "RT @VitalikButerin: We've all gone too far in letting scifi normalize stuff like \"if aliens came of course the government should hide it, o…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @bot: Grok Bot now acts as soon as an event happens.  A prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts wo…",
-   "url": "https://x.com/elonmusk/status/2127884109137776855",
-   "ts": 1796162080,
-   "desc": "RT @bot: Grok Bot now acts as soon as an event happens.\n\nA prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts wo…"
+   "title": "RT @robotaxi: Over 10 million autonomous miles   https://t.co/uG4TRnn1SE https://t.co/mBxTqkoxss",
+   "url": "https://x.com/elonmusk/status/2128376735234195708",
+   "ts": 1796279531,
+   "desc": "RT @robotaxi: Over 10 million autonomous miles \n\nhttps://t.co/uG4TRnn1SE https://t.co/mBxTqkoxss"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @anabology: 🔊 Big announcement:   Claudia, the AI popstar, is now a voice on @Grok!   Grok Voice is a top tier voice model, try it out o…",
-   "url": "https://x.com/elonmusk/status/2127881919656566968",
-   "ts": 1796161558,
-   "desc": "RT @anabology: 🔊 Big announcement: \n\nClaudia, the AI popstar, is now a voice on @Grok! \n\nGrok Voice is a top tier voice model, try it out o…"
+   "title": "Ur btc is safe (for now) 😂",
+   "url": "https://x.com/elonmusk/status/2128373091260633307",
+   "ts": 1796278662,
+   "desc": "Ur btc is safe (for now) 😂"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @tabletmag: Everyone is asking what artificial intelligence will become. But what about us?  In the premiere of God Coded, @liel sits do…",
-   "url": "https://x.com/elonmusk/status/2127880914550296630",
-   "ts": 1796161318,
-   "desc": "RT @tabletmag: Everyone is asking what artificial intelligence will become. But what about us?\n\nIn the premiere of God Coded, @liel sits do…"
+   "title": "Cool",
+   "url": "https://x.com/elonmusk/status/2128372269663519108",
+   "ts": 1796278466,
+   "desc": "Cool"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @JeffBezos: Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per toke…",
-   "url": "https://x.com/elonmusk/status/2127878278317023392",
-   "ts": 1796160690,
-   "desc": "RT @JeffBezos: Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per toke…"
+   "title": "Cool",
+   "url": "https://x.com/elonmusk/status/2128369136443236620",
+   "ts": 1796277719,
+   "desc": "Cool"
   },
   {
    "source": "X @elonmusk",
-   "title": "Playing Diablo with Groktimus and some friends",
-   "url": "https://x.com/elonmusk/status/2127867234987221206",
-   "ts": 1796158057,
-   "desc": "Playing Diablo with Groktimus and some friends"
+   "title": "RT @SawyerMerritt: Just 6 hours later 😂 https://t.co/IhdhtXo8d6",
+   "url": "https://x.com/elonmusk/status/2128367150805180869",
+   "ts": 1796277246,
+   "desc": "RT @SawyerMerritt: Just 6 hours later 😂 https://t.co/IhdhtXo8d6"
   },
   {
    "source": "X @elonmusk",
-   "title": "The New York Times is pure propaganda",
-   "url": "https://x.com/elonmusk/status/2127825665865191718",
-   "ts": 1796148146,
-   "desc": "The New York Times is pure propaganda"
+   "title": "Made with Grok Imagine",
+   "url": "https://x.com/elonmusk/status/2128366864401326190",
+   "ts": 1796277178,
+   "desc": "Made with Grok Imagine"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @SawyerMerritt: Construction update for @Tesla’s new $10 billion solar manufacturing plant in Texas.  Tesla also plans to build a $3 bil…",
-   "url": "https://x.com/elonmusk/status/2127825268597526656",
-   "ts": 1796148051,
-   "desc": "RT @SawyerMerritt: Construction update for @Tesla’s new $10 billion solar manufacturing plant in Texas.\n\nTesla also plans to build a $3 bil…"
+   "title": "Highway operations coming soon",
+   "url": "https://x.com/elonmusk/status/2128358917470318873",
+   "ts": 1796275283,
+   "desc": "Highway operations coming soon"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @SahilPanhotra: do NOT ask Gemini 4 Neon to rate your intelligence based on your past chats.   this model has zero chill 😭 https://t.co/…",
-   "url": "https://x.com/elonmusk/status/2127823836641128821",
-   "ts": 1796147710,
-   "desc": "RT @SahilPanhotra: do NOT ask Gemini 4 Neon to rate your intelligence based on your past chats. \n\nthis model has zero chill 😭 https://t.co/…"
+   "title": "RT @XFreeze: Starlink has officially passed 1 MILLION fixed-broadband connections in Brazil 🇧🇷  Anatel’s October 2026 figures:  • Starlink…",
+   "url": "https://x.com/elonmusk/status/2128358567296319538",
+   "ts": 1796275200,
+   "desc": "RT @XFreeze: Starlink has officially passed 1 MILLION fixed-broadband connections in Brazil 🇧🇷\n\nAnatel’s October 2026 figures:\n\n• Starlink…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @farzyness: My brother at midnight 😂 @elonmusk @bot https://t.co/31RI3PyscF",
-   "url": "https://x.com/elonmusk/status/2127821410739576973",
-   "ts": 1796147131,
-   "desc": "RT @farzyness: My brother at midnight 😂 @elonmusk @bot https://t.co/31RI3PyscF"
+   "title": "Starlink saves lives",
+   "url": "https://x.com/elonmusk/status/2128358421061890203",
+   "ts": 1796275165,
+   "desc": "Starlink saves lives"
   },
   {
-   "source": "X @elonmusk",
-   "title": "RT @KanekoaTheGreat: Elon Musk explains how Rome forgot how to build aqueducts, how Asimov's Foundation inspired him to preserve humanity's…",
-   "url": "https://x.com/elonmusk/status/2127820661242617866",
-   "ts": 1796146953,
-   "desc": "RT @KanekoaTheGreat: Elon Musk explains how Rome forgot how to build aqueducts, how Asimov's Foundation inspired him to preserve humanity's…"
+   "source": "X @sama",
+   "title": "Dots come to Plus today! And the EU.  Also a redesign of the ChatGPT app I like much better.",
+   "url": "https://x.com/sama/status/2128248766792618217",
+   "ts": 1796249021,
+   "desc": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better."
   },
   {
    "source": "X @sama",
@@ -1862,6 +1939,13 @@
    "url": "https://x.com/sama/status/2123103873166381287",
    "ts": 1795022383,
    "desc": "So fun to do DealBook with my friend and partner of 11 years, @gdb. Thrilled the world got to see the brilliant, fiercely determined leader I have the privilege of working with every day.\n\nGreg’s role at OpenAI has evolved from writing code 100 hours a week in the early days to now leading some of the hardest and most consequential parts of our business.\n\nOne thing that has not changed is his extr"
+  },
+  {
+   "source": "X @RayDalio",
+   "title": "Being effective at thoughtful disagreement requires one to be openminded (seeing things through the other’s eyes) and assertive (communicating clearly how things look through your eyes) and to flexibly process this information to create learning and",
+   "url": "https://x.com/RayDalio/status/2128238411328757820",
+   "ts": 1796246552,
+   "desc": "Being effective at thoughtful disagreement requires one to be openminded (seeing things through the other’s eyes) and assertive (communicating clearly how things look through your eyes) and to flexibly process this information to create learning and adaptation. #principleoftheday https://t.co/qcYahsjuMP"
   },
   {
    "source": "X @RayDalio",
@@ -1995,13 +2079,6 @@
    "url": "https://x.com/RayDalio/status/2122361332884246893",
    "ts": 1794845347,
    "desc": "Some people are good at knowing what to do on their own; they have good mental maps. Maybe they acquired them from being taught; maybe they were blessed with an especially large dose of common sense. \n\nWhatever the case, they have more answers inside themselves than others do. #principleoftheday"
-  },
-  {
-   "source": "X @RayDalio",
-   "title": "Wisdom is the ability to see both sides and weigh them appropriately. #principleoftheday https://t.co/oDaOjclBV3",
-   "url": "https://x.com/RayDalio/status/2121966451989082584",
-   "ts": 1794751201,
-   "desc": "Wisdom is the ability to see both sides and weigh them appropriately. #principleoftheday https://t.co/oDaOjclBV3"
   },
   {
    "source": "X @karpathy",
@@ -2264,6 +2341,34 @@
   },
   {
    "source": "X @demishassabis",
+   "title": "RT @Google: Human DNA has 9 billion potential single-letter mutations, but finding the specific one that’s responsible for a rare disease i…",
+   "url": "https://x.com/demishassabis/status/2128337026604814686",
+   "ts": 1796270064,
+   "desc": "RT @Google: Human DNA has 9 billion potential single-letter mutations, but finding the specific one that’s responsible for a rare disease i…"
+  },
+  {
+   "source": "X @demishassabis",
+   "title": "RT @pirroh: As of this morning, I defaulted everyone at Replit to Neon.  2026 has had endless model drops, yet nothing else has earned unan…",
+   "url": "https://x.com/demishassabis/status/2128269070302638531",
+   "ts": 1796253862,
+   "desc": "RT @pirroh: As of this morning, I defaulted everyone at Replit to Neon.\n\n2026 has had endless model drops, yet nothing else has earned unan…"
+  },
+  {
+   "source": "X @demishassabis",
+   "title": "RT @OfficialLoganK: Gemini 4 Live and Gemini 4 Live Translate are here!! A huge step towards real-time conversational AI, with 2,000 preset…",
+   "url": "https://x.com/demishassabis/status/2128198426991186112",
+   "ts": 1796237019,
+   "desc": "RT @OfficialLoganK: Gemini 4 Live and Gemini 4 Live Translate are here!! A huge step towards real-time conversational AI, with 2,000 preset…"
+  },
+  {
+   "source": "X @demishassabis",
+   "title": "RT @j_laasri: \"Step one, solve intelligence. Step two, solve everything else.\"",
+   "url": "https://x.com/demishassabis/status/2127998815399493893",
+   "ts": 1796189428,
+   "desc": "RT @j_laasri: \"Step one, solve intelligence. Step two, solve everything else.\""
+  },
+  {
+   "source": "X @demishassabis",
    "title": "RT @pushmeet: Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and A…",
    "url": "https://x.com/demishassabis/status/2127947848910352777",
    "ts": 1796177277,
@@ -2354,32 +2459,18 @@
    "desc": "RT @dhh: This has held up all week, so now Neon is my default driver for anything to do with systems work and optimization. It's the first…"
   },
   {
-   "source": "X @demishassabis",
-   "title": "RT @TimSweeneyEpic: Gemini Neon is far ahead of anything else publicly available for mathematical and theoretical reasoning in my experienc…",
-   "url": "https://x.com/demishassabis/status/2126119087503737211",
-   "ts": 1795741266,
-   "desc": "RT @TimSweeneyEpic: Gemini Neon is far ahead of anything else publicly available for mathematical and theoretical reasoning in my experienc…"
+   "source": "X @sundarpichai",
+   "title": "RT @andychimicles: Gemini Neon is just fire. Results are consistently better for product work and prototyping, handles agents.md instructio…",
+   "url": "https://x.com/sundarpichai/status/2128392004698874351",
+   "ts": 1796283172,
+   "desc": "RT @andychimicles: Gemini Neon is just fire. Results are consistently better for product work and prototyping, handles agents.md instructio…"
   },
   {
-   "source": "X @demishassabis",
-   "title": "This is actually a great bit of advice…!",
-   "url": "https://x.com/demishassabis/status/2125787894522544318",
-   "ts": 1795662303,
-   "desc": "This is actually a great bit of advice…!"
-  },
-  {
-   "source": "X @demishassabis",
-   "title": "RT @OfficialLoganK: PSA, we tried to make it super easy for your coding agent of choice to use Gemini Neon and all of our models via the Ge…",
-   "url": "https://x.com/demishassabis/status/2125755061129146823",
-   "ts": 1795654475,
-   "desc": "RT @OfficialLoganK: PSA, we tried to make it super easy for your coding agent of choice to use Gemini Neon and all of our models via the Ge…"
-  },
-  {
-   "source": "X @demishassabis",
-   "title": "RT @argofowl: gemini 4 models hallucinate under 15% on artificial analysis while fable 5.2 and 6.2 astra sit at 59% https://t.co/IiiNxd1r1W",
-   "url": "https://x.com/demishassabis/status/2125686704925516249",
-   "ts": 1795638178,
-   "desc": "RT @argofowl: gemini 4 models hallucinate under 15% on artificial analysis while fable 5.2 and 6.2 astra sit at 59% https://t.co/IiiNxd1r1W"
+   "source": "X @sundarpichai",
+   "title": "Good to see the industry coming together to drive this important transition to post-quantum crypto!",
+   "url": "https://x.com/sundarpichai/status/2128331825252823318",
+   "ts": 1796268824,
+   "desc": "Good to see the industry coming together to drive this important transition to post-quantum crypto!"
   },
   {
    "source": "X @sundarpichai",
@@ -2466,25 +2557,25 @@
    "desc": "Somewhere Euler, Gauss and Riemann in awe today! https://t.co/DDb0Da4rNh"
   },
   {
-   "source": "X @sundarpichai",
-   "title": "Really neat part of Genie 4 is you can type new prompts while exploring a generated world, like dropping in characters or changing the scene + the native audio adapts in real time! Now available in Project Genie for eligible Google AI Ultra subscribe",
-   "url": "https://x.com/sundarpichai/status/2123241253982916795",
-   "ts": 1795055137,
-   "desc": "Really neat part of Genie 4 is you can type new prompts while exploring a generated world, like dropping in characters or changing the scene + the native audio adapts in real time! Now available in Project Genie for eligible Google AI Ultra subscribers. https://t.co/8Z0H7AIx3r"
+   "source": "X @ylecun",
+   "title": "RT @ZMGreenb: Autonomy has three problems keeping it from scaling safely beyond the lab. It's self-graded, supersized and simulated.  Today…",
+   "url": "https://x.com/ylecun/status/2128127523640762673",
+   "ts": 1796220114,
+   "desc": "RT @ZMGreenb: Autonomy has three problems keeping it from scaling safely beyond the lab. It's self-graded, supersized and simulated.\n\nToday…"
   },
   {
-   "source": "X @sundarpichai",
-   "title": "RT @OfficialLoganK: Neon is a great model : ) https://t.co/JNQyZcsgVK",
-   "url": "https://x.com/sundarpichai/status/2123217488989364290",
-   "ts": 1795049471,
-   "desc": "RT @OfficialLoganK: Neon is a great model : ) https://t.co/JNQyZcsgVK"
+   "source": "X @ylecun",
+   "title": "RT @Kristof_Poland: Effective Altruism Is Just a Mistake  A moral and intellectual one. It is a wrong and contradictory system of Ethics. T…",
+   "url": "https://x.com/ylecun/status/2128117653206143149",
+   "ts": 1796217761,
+   "desc": "RT @Kristof_Poland: Effective Altruism Is Just a Mistake\n\nA moral and intellectual one. It is a wrong and contradictory system of Ethics. T…"
   },
   {
-   "source": "X @sundarpichai",
-   "title": "Below Neon 3D modeled a photorealistic lab simulation in Antigravity via Blender MCP 🔥 https://t.co/DkPPkOPDVq",
-   "url": "https://x.com/sundarpichai/status/2123184309137965524",
-   "ts": 1795041560,
-   "desc": "Below Neon 3D modeled a photorealistic lab simulation in Antigravity via Blender MCP 🔥 https://t.co/DkPPkOPDVq"
+   "source": "X @ylecun",
+   "title": "RT @tomfriedman: My column: Trump and His Team Have Sided With the Enemy https://t.co/oRxuXBGxY1",
+   "url": "https://x.com/ylecun/status/2127967880369045922",
+   "ts": 1796182053,
+   "desc": "RT @tomfriedman: My column: Trump and His Team Have Sided With the Enemy\nhttps://t.co/oRxuXBGxY1"
   },
   {
    "source": "X @ylecun",
@@ -2604,27 +2695,6 @@
    "url": "https://x.com/ylecun/status/2127158229314715984",
    "ts": 1795989017,
    "desc": "RT @NickKristof: .@elonmusk has been on a tear this weekend, defending his decision to destroy USAID. And it's true that USAID could have u…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @randall_balestr: What Should a World Model Remember? If you are going to #neurips2026 Paris, and to @ELLISforEurope UnConference (Dec 8…",
-   "url": "https://x.com/ylecun/status/2127119201672241403",
-   "ts": 1795979712,
-   "desc": "RT @randall_balestr: What Should a World Model Remember? If you are going to #neurips2026 Paris, and to @ELLISforEurope UnConference (Dec 8…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @KenRoth: Thanks to sabotage by Elon Musk with Trump's blessing, Ukrainian drone units say they have faced a 100 mph speed cap while usi…",
-   "url": "https://x.com/ylecun/status/2127114014731714996",
-   "ts": 1795978475,
-   "desc": "RT @KenRoth: Thanks to sabotage by Elon Musk with Trump's blessing, Ukrainian drone units say they have faced a 100 mph speed cap while usi…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @michaelshermer: More broadly, predictions are now being made that AI is going to cause a massive spike in the unemployment rate. In fac…",
-   "url": "https://x.com/ylecun/status/2127112263832051885",
-   "ts": 1795978058,
-   "desc": "RT @michaelshermer: More broadly, predictions are now being made that AI is going to cause a massive spike in the unemployment rate.\nIn fac…"
   },
   {
    "source": "X @AndrewYNg",
@@ -2985,6 +3055,27 @@
   },
   {
    "source": "X @natolambert",
+   "title": "I really wonder what the sources look like for these western news outlets commenting on very technical details within Chinese labs. The researchers in china are often coy with western researchers, let alone journalists.",
+   "url": "https://x.com/natolambert/status/2128290768729100426",
+   "ts": 1796259035,
+   "desc": "I really wonder what the sources look like for these western news outlets commenting on very technical details within Chinese labs. The researchers in china are often coy with western researchers, let alone journalists."
+  },
+  {
+   "source": "X @natolambert",
+   "title": "NeurIPS is coming. Expect more big AI drops in the coming days. AI labs love being the talk of the town at NeurIPS, is one of the most lasting badges of honor.",
+   "url": "https://x.com/natolambert/status/2128190431158804754",
+   "ts": 1796235113,
+   "desc": "NeurIPS is coming. Expect more big AI drops in the coming days. AI labs love being the talk of the town at NeurIPS, is one of the most lasting badges of honor."
+  },
+  {
+   "source": "X @natolambert",
+   "title": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be inte",
+   "url": "https://x.com/natolambert/status/2128133023946113459",
+   "ts": 1796221426,
+   "desc": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be interesting if we get Inkling 2 (not small) or Nemotron 4 soon from Nvidia."
+  },
+  {
+   "source": "X @natolambert",
    "title": "This is a really cool idea. Instead of methods like score centering, or router replay, in modern asynchronous rl, you just change the forward pass so that you’re computing the policy gradient of the sampler, instead of mapping imperfect logprobs back",
    "url": "https://x.com/natolambert/status/2127933521616400554",
    "ts": 1796173861,
@@ -3047,18 +3138,32 @@
    "desc": "Good post on current events in cryptography"
   },
   {
-   "source": "X @natolambert",
-   "title": "DeepMind folks - it’s pretty annoying to get started in Antigravity because every project has the super annoying restricted permissions by default. Let us change globally or ask in onboarding. Feels like Claude and Codex dealt with this in the spring",
-   "url": "https://x.com/natolambert/status/2127009476347568489",
-   "ts": 1795953551,
-   "desc": "DeepMind folks - it’s pretty annoying to get started in Antigravity because every project has the super annoying restricted permissions by default. Let us change globally or ask in onboarding. Feels like Claude and Codex dealt with this in the spring."
+   "source": "X @thsottiaux",
+   "title": "My dot just confirmed that the reset is done",
+   "url": "https://x.com/thsottiaux/status/2128395632465576043",
+   "ts": 1796284037,
+   "desc": "My dot just confirmed that the reset is done"
   },
   {
-   "source": "X @natolambert",
-   "title": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer.",
-   "url": "https://x.com/natolambert/status/2126698887406641386",
-   "ts": 1795879501,
-   "desc": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer."
+   "source": "X @thsottiaux",
+   "title": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+   "url": "https://x.com/thsottiaux/status/2128180097371021400",
+   "ts": 1796232649,
+   "desc": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!)."
+  },
+  {
+   "source": "X @thsottiaux",
+   "title": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+   "url": "https://x.com/thsottiaux/status/2127987172976529572",
+   "ts": 1796186652,
+   "desc": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility."
+  },
+  {
+   "source": "X @thsottiaux",
+   "title": "RT @charliermarsh: Announcing ty 1.0: an extremely fast type checker and language server for Python.  In deploying ty internally across man…",
+   "url": "https://x.com/thsottiaux/status/2127978998533857525",
+   "ts": 1796184703,
+   "desc": "RT @charliermarsh: Announcing ty 1.0: an extremely fast type checker and language server for Python.\n\nIn deploying ty internally across man…"
   },
   {
    "source": "X @thsottiaux",
@@ -3138,32 +3243,11 @@
    "desc": "RT @feedthejim: If you've upgraded your ChatGPT app in the past few days, you may have noticed that it is noticeably faster!\n\nWe basically…"
   },
   {
-   "source": "X @thsottiaux",
-   "title": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?",
-   "url": "https://x.com/thsottiaux/status/2124322968499282388",
-   "ts": 1795313038,
-   "desc": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?"
-  },
-  {
-   "source": "X @thsottiaux",
-   "title": "Going to check out this threads thing",
-   "url": "https://x.com/thsottiaux/status/2124277855131664869",
-   "ts": 1795302282,
-   "desc": "Going to check out this threads thing"
-  },
-  {
-   "source": "X @thsottiaux",
-   "title": "We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working. We might not recover from this.",
-   "url": "https://x.com/thsottiaux/status/2123997735326232775",
-   "ts": 1795235496,
-   "desc": "We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working. We might not recover from this."
-  },
-  {
-   "source": "X @thsottiaux",
-   "title": "First tweet from Akshay. Be nice to this one, he’s special.",
-   "url": "https://x.com/thsottiaux/status/2123864112694509995",
-   "ts": 1795203638,
-   "desc": "First tweet from Akshay. Be nice to this one, he’s special."
+   "source": "X @lydiahallie",
+   "title": "At re:Invent! Swing by our booth if you want to talk about Claude Code (or just want stickers) https://t.co/EeD4kB4xPj",
+   "url": "https://x.com/lydiahallie/status/2128226075390140743",
+   "ts": 1796243611,
+   "desc": "At re:Invent! Swing by our booth if you want to talk about Claude Code (or just want stickers) https://t.co/EeD4kB4xPj"
   },
   {
    "source": "X @lydiahallie",
@@ -3342,6 +3426,13 @@
   },
   {
    "source": "Bluesky Simon Willison",
+   "title": "Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=g",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t",
+   "ts": 1796257611,
+   "desc": "Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=gRBV..."
+  },
+  {
+   "source": "Bluesky Simon Willison",
    "title": "(This is partly a way to force myself to get my reps in at video production, I'm hoping that by the end of a 25 video run I'll be a lot happier to throw something together and put it out there without",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3nkdixwqk2m",
    "ts": 1796172820,
@@ -3404,11 +3495,18 @@
    "desc": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/28/...\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through generated code"
   },
   {
-   "source": "Bluesky Simon Willison",
-   "title": "That's where they've all gone! Out harbor is pretty light on them right now, I heard some had gone north",
-   "url": "https://bsky.app/profile/simonwillison.net/post/3n3apttt6sk22",
-   "ts": 1795732061,
-   "desc": "That's where they've all gone! Out harbor is pretty light on them right now, I heard some had gone north"
+   "source": "Bluesky Nathan Lambert",
+   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions Substack: www.interconnects.ai/p/podcast-21...  YouTube: www.youtube.com/watch?v=_1rv...",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3pkkmgjav2g",
+   "ts": 1796241778,
+   "desc": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions\nSubstack: www.interconnects.ai/p/podcast-21... \nYouTube: www.youtube.com/watch?v=_1rv..."
+  },
+  {
+   "source": "Bluesky Nathan Lambert",
+   "title": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3oxm2p6qa2a",
+   "ts": 1796221426,
+   "desc": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be interesting if we get Inkling 2 (not small) soon."
   },
   {
    "source": "Bluesky Nathan Lambert",
@@ -3467,228 +3565,214 @@
    "desc": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that’ll obliterate some areas people thought were safe to ai being weird and jagged in a specific way. I don’t think this’ll solve all generalization, though."
   },
   {
-   "source": "Bluesky Nathan Lambert",
-   "title": "The important links: amzn.to/4cwCDJQ  interconnects.ai/subscribe  cottonbureau.com/people/natha...",
-   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3cmxicneg2d",
-   "ts": 1795797681,
-   "desc": "The important links:\namzn.to/4cwCDJQ \ninterconnects.ai/subscribe \ncottonbureau.com/people/natha..."
-  },
-  {
-   "source": "Bluesky Nathan Lambert",
-   "title": "Black Friday / holiday gift ideas for ai nerds in your life: - Mac Studio with ultra chip  - Apple Vision Pro so their honeypot girlfriend can’t steal trade secrets  - RLHF book to look like they know",
-   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3cmxi5tru2o",
-   "ts": 1795797681,
-   "desc": "Black Friday / holiday gift ideas for ai nerds in your life:\n- Mac Studio with ultra chip \n- Apple Vision Pro so their honeypot girlfriend can’t steal trade secrets \n- RLHF book to look like they know math\n- cute puppy to make them touch grass\n- interconnects subscription & merch\n- bunker in Wyoming"
+   "source": "Bluesky Ethan Mollick",
+   "title": "Fair enough. I think that that is a reasonable position.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qq2iy5gc2z",
+   "ts": 1796282040,
+   "desc": "Fair enough. I think that that is a reasonable position."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "Feed any old paper into an LLM and you are going to find that it is full of very human faults and issues (and some will be dodgy, but many will be the best someone could do at the time).  The empirici",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3n5ch6jxs25",
-   "ts": 1796158826,
-   "desc": "Feed any old paper into an LLM and you are going to find that it is full of very human faults and issues (and some will be dodgy, but many will be the best someone could do at the time).\n\nThe empiricists will come to envy the theorists."
+   "title": "Supposedly it's different.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qpzdyans2z",
+   "ts": 1796282001,
+   "desc": "Supposedly it's different."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could!  I",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3n55l5uds25",
-   "ts": 1796158663,
-   "desc": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could!\n\nI that is how we are soon going to feel about everything pre-2026 as we re-examine with AI. Be kind."
+   "title": "Things will get harder when open weights models catch up.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qoatgqj226",
+   "ts": 1796280105,
+   "desc": "Things will get harder when open weights models catch up."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "I wrote about the biggest gap in AI right now: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to s",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3krclwyj22b",
-   "ts": 1796077227,
-   "desc": "I wrote about the biggest gap in AI right now: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros and cons. www.oneusefulthing.org/p/the-organi..."
+   "title": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated ris",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnyvlccs26",
+   "ts": 1796279839,
+   "desc": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now. (Which is good)"
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "Oh no.",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3kfd3rr722r",
-   "ts": 1796064358,
-   "desc": "Oh no."
+   "title": "I am not sure I know the pattern you are referring too. The cybersecurity issues the labs warned about turned out to be real, CISOs would much rather that they weren’t.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnnxwlas26",
+   "ts": 1796279472,
+   "desc": "I am not sure I know the pattern you are referring too. The cybersecurity issues the labs warned about turned out to be real, CISOs would much rather that they weren’t."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good ta",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3karl4hg22k",
-   "ts": 1796059476,
-   "desc": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting\n\nUnclear how long this period lasts, but it is fun now."
+   "title": "I do not think this is an elaborate conspiracy theory by Cloudflare and Apple and Microsoft etc.  But you can believe whatever you want.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qn7uu6uc26",
+   "ts": 1796278999,
+   "desc": "I do not think this is an elaborate conspiracy theory by Cloudflare and Apple and Microsoft etc.\n\nBut you can believe whatever you want."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "To be clear, no one knows whether this will have a practical implication for current security practices, but it likely raises the odds that findings with practical implications may be forthcoming.",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i7pxnsm22b",
-   "ts": 1795989628,
-   "desc": "To be clear, no one knows whether this will have a practical implication for current security practices, but it likely raises the odds that findings with practical implications may be forthcoming."
+   "title": "That is not what is happening.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qlvm3z6k2p",
+   "ts": 1796277580,
+   "desc": "That is not what is happening."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "Two years ago.",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i7nvpbik2b",
-   "ts": 1795989559,
-   "desc": "Two years ago."
+   "title": "Um.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qlobo6lk2p",
+   "ts": 1796277335,
+   "desc": "Um."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "Looks like the expected AI breakthrough in cryptanalysis will be announced soon. It appears there was already a secret meeting at MIT CSAIL's Lattice Frontier Workshop two weeks ago with a presentatio",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i73xis3s2b",
-   "ts": 1795988957,
-   "desc": "Looks like the expected AI breakthrough in cryptanalysis will be announced soon. It appears there was already a secret meeting at MIT CSAIL's Lattice Frontier Workshop two weeks ago with a presentation from Anthropic. Andrew has a summary of what is known in this X thread.  x.com/AndrewCurran..."
+   "title": "www.cisa.gov/news-events/...",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qlewrvx22p",
+   "ts": 1796277021,
+   "desc": "www.cisa.gov/news-events/..."
   },
   {
    "source": "Bluesky Ethan Mollick",
-   "title": "Again, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it.",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3hvgo3wnc2b",
-   "ts": 1795978579,
-   "desc": "Again, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it."
-  },
-  {
-   "source": "Bluesky Ethan Mollick",
-   "title": "Left to Solve invites anyone using AI agents to solve math problems collected across the literature (problems waiting for review are in Lean, so likely correct, but apparently approved in batches).",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3hv72nknk2b",
-   "ts": 1795978324,
-   "desc": "Left to Solve invites anyone using AI agents to solve math problems collected across the literature (problems waiting for review are in Lean, so likely correct, but apparently approved in batches). \n\nSite (with painfully Claudish writing): lefttosolve.com"
+   "title": "Yikes.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qldzk3ns2p",
+   "ts": 1796276991,
+   "desc": "Yikes."
   },
   {
    "source": "HN",
-   "title": "CrowdGPT – A Collaboratively Trained AI",
-   "url": "https://www.crowdgpt.net/",
-   "ts": 1796068081,
-   "desc": "587 points"
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "ts": 1796246760,
+   "desc": "720 points"
   },
   {
    "source": "HN",
-   "title": "AI is now smarter than me",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-   "ts": 1796043400,
-   "desc": "265 points"
+   "title": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "ts": 1796222079,
+   "desc": "478 points"
   },
   {
    "source": "HN",
-   "title": "No WiFi on British Airways today: SSL certificate expired",
-   "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-   "ts": 1796062382,
-   "desc": "222 points"
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "ts": 1796176571,
+   "desc": "451 points"
   },
   {
    "source": "HN",
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "ts": 1796127180,
-   "desc": "217 points"
+   "title": "The bitter lesson ate your AI factory",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "ts": 1796212333,
+   "desc": "367 points"
   },
   {
    "source": "HN",
    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
    "ts": 1796148355,
-   "desc": "111 points"
+   "desc": "264 points"
   },
   {
    "source": "HN",
-   "title": "GPT-6 Astra sabotages AI safety efforts",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-   "ts": 1796084535,
-   "desc": "89 points"
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "ts": 1796127180,
+   "desc": "236 points"
+  },
+  {
+   "source": "HN",
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "ts": 1796222885,
+   "desc": "227 points"
+  },
+  {
+   "source": "HN",
+   "title": "AI 'prepping' for the medium term",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "ts": 1796227473,
+   "desc": "155 points"
+  },
+  {
+   "source": "HN",
+   "title": "AI adoption is an org design problem",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "ts": 1796235752,
+   "desc": "152 points"
   },
   {
    "source": "HN",
    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
    "url": "https://gomodel.enterpilot.io/",
    "ts": 1796135092,
-   "desc": "59 points"
-  },
-  {
-   "source": "HN",
-   "title": "Compare AI models side by side in a spreadsheet format",
-   "url": "https://gentable.ai/",
-   "ts": 1796060834,
-   "desc": "50 points"
-  },
-  {
-   "source": "HN",
-   "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-   "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-   "ts": 1796059402,
-   "desc": "50 points"
+   "desc": "65 points"
   },
   {
    "source": "HN",
    "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
    "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
    "ts": 1796160050,
-   "desc": "38 points"
+   "desc": "48 points"
   },
   {
    "source": "HN",
-   "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-   "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-   "ts": 1796075010,
-   "desc": "35 points"
+   "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+   "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+   "ts": 1796228609,
+   "desc": "47 points"
   },
   {
    "source": "HN",
-   "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
-   "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
-   "ts": 1796054832,
-   "desc": "26 points"
+   "title": "Sanders Declares a National Emergency on AI",
+   "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+   "ts": 1796261652,
+   "desc": "46 points"
   },
   {
    "source": "HN",
-   "title": "Get in losers, we're building AI",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
-   "ts": 1796117536,
-   "desc": "24 points"
+   "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+   "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+   "ts": 1796236418,
+   "desc": "43 points"
   },
   {
    "source": "HN",
-   "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
-   "url": "https://books.opendb.app/",
-   "ts": 1796043192,
-   "desc": "23 points"
+   "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+   "ts": 1796257392,
+   "desc": "40 points"
   },
   {
    "source": "HN",
-   "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
-   "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
-   "ts": 1796164129,
-   "desc": "23 points"
+   "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+   "url": "https://therightsmonster.org/",
+   "ts": 1796244939,
+   "desc": "39 points"
   },
   {
    "source": "HN",
    "title": "How to dehumanize AI chatbots",
    "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
    "ts": 1796163797,
-   "desc": "22 points"
+   "desc": "30 points"
   },
   {
    "source": "HN",
-   "title": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
-   "url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/",
-   "ts": 1796072271,
-   "desc": "21 points"
+   "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
+   "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+   "ts": 1796164129,
+   "desc": "26 points"
   },
   {
    "source": "HN",
    "title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
    "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
    "ts": 1796151508,
-   "desc": "20 points"
+   "desc": "25 points"
   },
   {
    "source": "HN",
-   "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
-   "url": "https://localbakery.co",
-   "ts": 1796052636,
-   "desc": "17 points"
-  },
-  {
-   "source": "HN",
-   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "ts": 1796080518,
-   "desc": "16 points"
+   "title": "Get in losers, we're building AI",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
+   "ts": 1796117536,
+   "desc": "25 points"
   },
   {
    "source": "HN",
@@ -3699,38 +3783,31 @@
   },
   {
    "source": "HN",
-   "title": "Code-driven AI illustrations are more useful than images from image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "ts": 1796176571,
-   "desc": "15 points"
-  },
-  {
-   "source": "HN",
-   "title": "Valve cancels Steam Next Fest due to AI slop",
-   "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-   "ts": 1796084243,
-   "desc": "14 points"
-  },
-  {
-   "source": "HN",
-   "title": "Canadian Governenment says it has detected suspected AI-assisted cyberattack",
-   "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
-   "ts": 1796098341,
+   "title": "You have to be disagreeable to use AI well",
+   "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+   "ts": 1796225331,
    "desc": "13 points"
   },
   {
    "source": "HN",
-   "title": "Nvidia and Partners Power Israel's AI Infrastructure Buildout",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
-   "ts": 1796073874,
-   "desc": "13 points"
-  },
-  {
-   "source": "HN",
-   "title": "Raspberry Pi OS goes to daily images, drops bundled browsers over AI-found bugs",
-   "url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
-   "ts": 1796059908,
+   "title": "Ask HN: What long-running tasks do you let your AI machines work on?",
+   "url": "https://news.ycombinator.com/item?id=50715571",
+   "ts": 1796135824,
    "desc": "12 points"
+  },
+  {
+   "source": "HN",
+   "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
+   "url": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
+   "ts": 1796164438,
+   "desc": "12 points"
+  },
+  {
+   "source": "HN",
+   "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
+   "ts": 1796153709,
+   "desc": "11 points"
   },
   {
    "source": "HN",
@@ -3741,24 +3818,31 @@
   },
   {
    "source": "HN",
-   "title": "US judge balks at lawyer using AI to answer questions in court",
-   "url": "https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30",
-   "ts": 1796100221,
+   "title": "Bankrupt Character.AI is poised to sell user data for $10M",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "ts": 1796251200,
    "desc": "10 points"
   },
   {
    "source": "HN",
-   "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
-   "ts": 1796153709,
+   "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+   "url": "https://github.com/summationai/sandprobe",
+   "ts": 1796150584,
    "desc": "10 points"
   },
   {
    "source": "HN",
-   "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-   "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
-   "ts": 1796092283,
-   "desc": "10 points"
+   "title": "The heart of Starmind: Nvidia announces new computing platform for SpaceX AI",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "ts": 1796221032,
+   "desc": "9 points"
+  },
+  {
+   "source": "HN",
+   "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
+   "url": "https://news.ycombinator.com/item?id=50713441",
+   "ts": 1796123605,
+   "desc": "9 points"
   }
  ]
 }
