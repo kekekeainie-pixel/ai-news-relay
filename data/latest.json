@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T08:00:45.458848+00:00",
- "count": 561,
+ "generated_at": "2026-12-06T20:50:42.119413+00:00",
+ "count": 562,
  "stats": [
   {
    "source": "X (自建客户端)",
-   "count": 491,
+   "count": 492,
    "note": "49 账号"
   },
   {
@@ -626,6 +626,13 @@
   },
   {
    "source": "X @huggingface",
+   "title": "RT @vanstriendaniel: Coding agents + @huggingface Jobs + HF Container Repos is a killer combo.  Even with uv, pulling ~6 GB of CUDA wheels…",
+   "url": "https://x.com/huggingface/status/2129633030134198352",
+   "ts": 1796579055,
+   "desc": "RT @vanstriendaniel: Coding agents + @huggingface Jobs + HF Container Repos is a killer combo.\n\nEven with uv, pulling ~6 GB of CUDA wheels…"
+  },
+  {
+   "source": "X @huggingface",
    "title": "RT @HuggingPapers: Black Forest Labs just released Flung 8B on Hugging Face  A language flow model that drafts 128 tokens at once and refin…",
    "url": "https://x.com/huggingface/status/2128888339453403569",
    "ts": 1796401507,
@@ -756,13 +763,6 @@
    "url": "https://x.com/huggingface/status/2128045481821684114",
    "ts": 1796200554,
    "desc": "RT @SergioPaniego: on-policy distillation for agents is now in TRL!\n\na small agent practices in the same environments you use for RL, and a…"
-  },
-  {
-   "source": "X @huggingface",
-   "title": "RT @ClementDelangue: We just released our latest State of Open Source AI and reading it, I can't refrain from believing that it could be th…",
-   "url": "https://x.com/huggingface/status/2127835328773763273",
-   "ts": 1796150450,
-   "desc": "RT @ClementDelangue: We just released our latest State of Open Source AI and reading it, I can't refrain from believing that it could be th…"
   },
   {
    "source": "X @NousResearch",
@@ -1606,6 +1606,13 @@
   },
   {
    "source": "X @opencode",
+   "title": "SubQ Savant 1.4 is now available in OpenCode  4M Context Multi-modal No training on data  Free for the next few days",
+   "url": "https://x.com/opencode/status/2129650503659483168",
+   "ts": 1796583221,
+   "desc": "SubQ Savant 1.4 is now available in OpenCode\n\n4M Context\nMulti-modal\nNo training on data\n\nFree for the next few days"
+  },
+  {
+   "source": "X @opencode",
    "title": "Tinsel Alpha is free for the next few days  - 1M Context - Multi-modal - No training on data  A small model for high-volume coding and tool-use tasks. Available in limited regions.",
    "url": "https://x.com/opencode/status/2129061559817076877",
    "ts": 1796442806,
@@ -1668,32 +1675,46 @@
    "desc": "RT @kitlangton: Hex does meetings now. Your robots can follow along and search past transcripts. \n\n100% free &amp; local, as usual.\n\nHere's a n…"
   },
   {
-   "source": "X @opencode",
-   "title": "RT @jlongster: A little blog post showing some examples of psychoscript. https://t.co/C7IrrQvhxy",
-   "url": "https://x.com/opencode/status/2125756943566503966",
-   "ts": 1795654924,
-   "desc": "RT @jlongster: A little blog post showing some examples of psychoscript. https://t.co/C7IrrQvhxy"
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: SubQ Savant 1.4 is now live in Command Code.  - 4M context (first of its kind) - 20x cheaper than Sonnet - Available all…",
+   "url": "https://x.com/CommandCodeAI/status/2129645714011828240",
+   "ts": 1796582079,
+   "desc": "RT @CommandCodeAI: SubQ Savant 1.4 is now live in Command Code.\n\n- 4M context (first of its kind)\n- 20x cheaper than Sonnet\n- Available all…"
   },
   {
    "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: MOAT members getting more cheaper tokens.  $5/mo gives you access to wholesale price.  Three new model discounts are now…",
-   "url": "https://x.com/CommandCodeAI/status/2129454521193763193",
-   "ts": 1796536495,
-   "desc": "RT @CommandCodeAI: MOAT members getting more cheaper tokens.\n\n$5/mo gives you access to wholesale price.\n\nThree new model discounts are now…"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: GLM-5.4 now 25% off for all MOAT members.",
-   "url": "https://x.com/CommandCodeAI/status/2129308721033679296",
-   "ts": 1796501734,
-   "desc": "RT @CommandCodeAI: GLM-5.4 now 25% off for all MOAT members."
+   "title": "RT @CommandCodeAI: Beam 1.0 Contributor is now FREE in Command Code.  - 1000 reqs/day - 1M token context window - For all plans + MOAT memb…",
+   "url": "https://x.com/CommandCodeAI/status/2129645686048367089",
+   "ts": 1796582073,
+   "desc": "RT @CommandCodeAI: Beam 1.0 Contributor is now FREE in Command Code.\n\n- 1000 reqs/day\n- 1M token context window\n- For all plans + MOAT memb…"
   },
   {
    "source": "X @commandcodeai",
    "title": "RT @CommandCodeAI: Tinsel Alpha is now live and free in Command Code.  - 1M token context - Multimodal support - Good at code edits &amp; tool…",
-   "url": "https://x.com/CommandCodeAI/status/2129308680961335387",
-   "ts": 1796501724,
+   "url": "https://x.com/CommandCodeAI/status/2129645657417990205",
+   "ts": 1796582066,
    "desc": "RT @CommandCodeAI: Tinsel Alpha is now live and free in Command Code.\n\n- 1M token context\n- Multimodal support\n- Good at code edits &amp; tool…"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: Flint 1.1 is now FREE in Command Code.  - 1000 requests/day - 262K token context window - 39.8B total, 2.5B active param…",
+   "url": "https://x.com/CommandCodeAI/status/2129645638073934335",
+   "ts": 1796582061,
+   "desc": "RT @CommandCodeAI: Flint 1.1 is now FREE in Command Code.\n\n- 1000 requests/day\n- 262K token context window\n- 39.8B total, 2.5B active param…"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: GLM-5.4 now 25% off for all MOAT members.",
+   "url": "https://x.com/CommandCodeAI/status/2129645620084568533",
+   "ts": 1796582057,
+   "desc": "RT @CommandCodeAI: GLM-5.4 now 25% off for all MOAT members."
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: MOAT members getting more cheaper tokens.  $5/mo gives you access to wholesale price.  Three new model discounts are now…",
+   "url": "https://x.com/CommandCodeAI/status/2129645577386471777",
+   "ts": 1796582047,
+   "desc": "RT @CommandCodeAI: MOAT members getting more cheaper tokens.\n\n$5/mo gives you access to wholesale price.\n\nThree new model discounts are now…"
   },
   {
    "source": "X @commandcodeai",
@@ -1701,13 +1722,6 @@
    "url": "https://x.com/CommandCodeAI/status/2129231752799695162",
    "ts": 1796483383,
    "desc": "Tinsel Alpha is now live and free in Command Code.\n\n- 1M token context\n- Multimodal support\n- Good at code edits &amp; tool calls\n\nAvailable for all plans but region limited."
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: Flint 1.1 is now FREE in Command Code.  - 1000 requests/day - 262K token context window - 39.8B total, 2.5B active param…",
-   "url": "https://x.com/CommandCodeAI/status/2129072086207635619",
-   "ts": 1796445316,
-   "desc": "RT @CommandCodeAI: Flint 1.1 is now FREE in Command Code.\n\n- 1000 requests/day\n- 262K token context window\n- 39.8B total, 2.5B active param…"
   },
   {
    "source": "X @commandcodeai",
@@ -1732,13 +1746,6 @@
   },
   {
    "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: Beam 1.0 Contributor is now FREE in Command Code.  - 1000 reqs/day - 1M token context window - For all plans + MOAT memb…",
-   "url": "https://x.com/CommandCodeAI/status/2128741616269844866",
-   "ts": 1796366526,
-   "desc": "RT @CommandCodeAI: Beam 1.0 Contributor is now FREE in Command Code.\n\n- 1000 reqs/day\n- 1M token context window\n- For all plans + MOAT memb…"
-  },
-  {
-   "source": "X @commandcodeai",
    "title": "Beam 1.0 Contributor is now FREE in Command Code.  - 1000 reqs/day - 1M token context window - For all plans + MOAT members  Try it now!",
    "url": "https://x.com/CommandCodeAI/status/2128702119431819432",
    "ts": 1796357109,
@@ -1750,13 +1757,6 @@
    "url": "https://x.com/CommandCodeAI/status/2128693000197046752",
    "ts": 1796354935,
    "desc": "RT @CommandCodeAI: MiniMax-M4 now live in Command Code GOAT.\n\n- 1M token context\n- 2.74T total, 66B active params\n- Multimodal with reasoni…"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: SubQ Savant 1.4 is now live in Command Code.  - 4M context (first of its kind) - 20x cheaper than Sonnet - Available all…",
-   "url": "https://x.com/CommandCodeAI/status/2128692949873815949",
-   "ts": 1796354923,
-   "desc": "RT @CommandCodeAI: SubQ Savant 1.4 is now live in Command Code.\n\n- 4M context (first of its kind)\n- 20x cheaper than Sonnet\n- Available all…"
   },
   {
    "source": "X @commandcodeai",
@@ -1788,143 +1788,150 @@
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @GuntherEagleman: Bill Gates belongs in prison.",
-   "url": "https://x.com/elonmusk/status/2129481968559825360",
-   "ts": 1796543039,
-   "desc": "RT @GuntherEagleman: Bill Gates belongs in prison."
+   "title": "RT @brivael: Bill Gates will go down as the biggest net negative in human history.  And Steve Jobs saw it back in 1995.  \"The only problem…",
+   "url": "https://x.com/elonmusk/status/2129659104264376583",
+   "ts": 1796585272,
+   "desc": "RT @brivael: Bill Gates will go down as the biggest net negative in human history.\n\nAnd Steve Jobs saw it back in 1995.\n\n\"The only problem…"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @ArthurMacwaters: hall of fame post https://t.co/Ra0nTUpCks",
+   "url": "https://x.com/elonmusk/status/2129659058160345591",
+   "ts": 1796585261,
+   "desc": "RT @ArthurMacwaters: hall of fame post https://t.co/Ra0nTUpCks"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "💯",
+   "url": "https://x.com/elonmusk/status/2129657498298675302",
+   "ts": 1796584889,
+   "desc": "💯"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver Cybertrucks in a year",
+   "url": "https://x.com/elonmusk/status/2129657428526379467",
+   "ts": 1796584872,
+   "desc": "RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver Cybertrucks in a year"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @BollFILMS: USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and ot…",
+   "url": "https://x.com/elonmusk/status/2129656609173299392",
+   "ts": 1796584677,
+   "desc": "RT @BollFILMS: USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and ot…"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "💯",
+   "url": "https://x.com/elonmusk/status/2129656245493592539",
+   "ts": 1796584590,
+   "desc": "💯"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "Really? Wow",
+   "url": "https://x.com/elonmusk/status/2129655971689472192",
+   "ts": 1796584525,
+   "desc": "Really? Wow"
   },
   {
    "source": "X @elonmusk",
    "title": "True",
-   "url": "https://x.com/elonmusk/status/2129481901467488282",
-   "ts": 1796543023,
+   "url": "https://x.com/elonmusk/status/2129639789695791521",
+   "ts": 1796580667,
    "desc": "True"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @cb_doge: Bill Gates said that electric semi-trucks would never happen.  Elon Musk: https://t.co/5ymPnwM1XC",
-   "url": "https://x.com/elonmusk/status/2129481507685417366",
-   "ts": 1796542929,
-   "desc": "RT @cb_doge: Bill Gates said that electric semi-trucks would never happen.\n\nElon Musk: https://t.co/5ymPnwM1XC"
+   "title": "RT @XFreeze: Elon Musk on the harsh reality of philanthropy and the illusion of goodness:  “I agree with love of humanity, and I think we s…",
+   "url": "https://x.com/elonmusk/status/2129619648366653596",
+   "ts": 1796575865,
+   "desc": "RT @XFreeze: Elon Musk on the harsh reality of philanthropy and the illusion of goodness:\n\n“I agree with love of humanity, and I think we s…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @BasedMikeLee: If anyone needs U.S. taxpayer funding through USAID, it’s Bill Gates",
-   "url": "https://x.com/elonmusk/status/2129480692505649402",
-   "ts": 1796542735,
-   "desc": "RT @BasedMikeLee: If anyone needs U.S. taxpayer funding through USAID, it’s Bill Gates"
+   "title": "Hypocrite Hamilton",
+   "url": "https://x.com/elonmusk/status/2129619553705480507",
+   "ts": 1796575842,
+   "desc": "Hypocrite Hamilton"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @DC_Draino: This is wild.   USAID was basically a secret government front for the Gates Foundation.",
-   "url": "https://x.com/elonmusk/status/2129480640668266542",
-   "ts": 1796542723,
-   "desc": "RT @DC_Draino: This is wild. \n\nUSAID was basically a secret government front for the Gates Foundation."
+   "title": "RT @cb_doge: \"𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online,…",
+   "url": "https://x.com/elonmusk/status/2129619476031086791",
+   "ts": 1796575824,
+   "desc": "RT @cb_doge: \"𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online,…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @kylenabecker: Explosive Receipts Unearthed That Explain Everything About Bill Gates’ Love for USAID  Elon Musk put it succinctly, “Gate…",
-   "url": "https://x.com/elonmusk/status/2129480515153805619",
-   "ts": 1796542693,
-   "desc": "RT @kylenabecker: Explosive Receipts Unearthed That Explain Everything About Bill Gates’ Love for USAID\n\nElon Musk put it succinctly, “Gate…"
+   "title": "Yeah, that’s real",
+   "url": "https://x.com/elonmusk/status/2129619436193685625",
+   "ts": 1796575814,
+   "desc": "Yeah, that’s real"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @SpaceX: Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/9eXYbYtcjT",
-   "url": "https://x.com/elonmusk/status/2129480409696145873",
-   "ts": 1796542668,
-   "desc": "RT @SpaceX: Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/9eXYbYtcjT"
+   "title": "RT @satyanadella: https://t.co/D6jiYnvajA",
+   "url": "https://x.com/elonmusk/status/2129618586188857504",
+   "ts": 1796575612,
+   "desc": "RT @satyanadella: https://t.co/D6jiYnvajA"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @johnfederspiel: Terafab is accelerating",
-   "url": "https://x.com/elonmusk/status/2129480359033405511",
-   "ts": 1796542656,
-   "desc": "RT @johnfederspiel: Terafab is accelerating"
+   "title": "RT @SERobinsonJr: Last nights SpaceX Starbase Christmas Party https://t.co/1o8px4QXTE",
+   "url": "https://x.com/elonmusk/status/2129618446866681922",
+   "ts": 1796575578,
+   "desc": "RT @SERobinsonJr: Last nights SpaceX Starbase Christmas Party https://t.co/1o8px4QXTE"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @TheFP: The USAID Files complete a chilling picture we saw only part of in the Twitter Files: a blueprint for global censorship. Officia…",
-   "url": "https://x.com/elonmusk/status/2129480183182680109",
-   "ts": 1796542614,
-   "desc": "RT @TheFP: The USAID Files complete a chilling picture we saw only part of in the Twitter Files: a blueprint for global censorship. Officia…"
+   "title": "RT @KatieMiller: President Obama appointed Rajiv Shah to be USAID Administrator in 2009.   He ran agricultural development at the Gates Fou…",
+   "url": "https://x.com/elonmusk/status/2129618341237338609",
+   "ts": 1796575553,
+   "desc": "RT @KatieMiller: President Obama appointed Rajiv Shah to be USAID Administrator in 2009. \n\nHe ran agricultural development at the Gates Fou…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @AdamLowisz: Bill Gates turned USAID into a slush fund for his propaganda arm.",
-   "url": "https://x.com/elonmusk/status/2129480103126004209",
-   "ts": 1796542595,
-   "desc": "RT @AdamLowisz: Bill Gates turned USAID into a slush fund for his propaganda arm."
+   "title": "RT @neontaster: Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not t…",
+   "url": "https://x.com/elonmusk/status/2129618298073465290",
+   "ts": 1796575543,
+   "desc": "RT @neontaster: Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not t…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @iam_smx: That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live  “Is Saturday Night Live really liv…",
-   "url": "https://x.com/elonmusk/status/2129478366503866876",
-   "ts": 1796542181,
-   "desc": "RT @iam_smx: That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live\n\n“Is Saturday Night Live really liv…"
+   "title": "Was surprising to learn that Gates does not understand technology and he doesn’t even try",
+   "url": "https://x.com/elonmusk/status/2129616860215676983",
+   "ts": 1796575200,
+   "desc": "Was surprising to learn that Gates does not understand technology and he doesn’t even try"
   },
   {
    "source": "X @elonmusk",
-   "title": "Checkmate 🤣🤣",
-   "url": "https://x.com/elonmusk/status/2129478288037089565",
-   "ts": 1796542162,
-   "desc": "Checkmate 🤣🤣"
+   "title": "USAID was a slush fund for Bill Gates",
+   "url": "https://x.com/elonmusk/status/2129616421529477139",
+   "ts": 1796575095,
+   "desc": "USAID was a slush fund for Bill Gates"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @MrAndyNgo: Yes, they do. Asian Americans have been brainwashed through American education and media to support our enemies.",
-   "url": "https://x.com/elonmusk/status/2129476601578696754",
-   "ts": 1796541760,
-   "desc": "RT @MrAndyNgo: Yes, they do. Asian Americans have been brainwashed through American education and media to support our enemies."
+   "title": "RT @cb_doge: BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵  • Around 3,…",
+   "url": "https://x.com/elonmusk/status/2129616083774501246",
+   "ts": 1796575015,
+   "desc": "RT @cb_doge: BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵\n\n• Around 3,…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @cremieuxrecueil: One of the most fascinating plots you'll see this week:  The top-1%'s share of surplus income--income generated above…",
-   "url": "https://x.com/elonmusk/status/2129476539565867338",
-   "ts": 1796541745,
-   "desc": "RT @cremieuxrecueil: One of the most fascinating plots you'll see this week:\n\nThe top-1%'s share of surplus income--income generated above…"
+   "title": "RT @BrianRoemmele: Dear @SpaceXSI @Grok Bot team (@mattyp),  First, thank you for Grok Bot. Nothing else in its class comes close, and it's…",
+   "url": "https://x.com/elonmusk/status/2129509545307160979",
+   "ts": 1796549614,
+   "desc": "RT @BrianRoemmele: Dear @SpaceXSI @Grok Bot team (@mattyp),\n\nFirst, thank you for Grok Bot. Nothing else in its class comes close, and it's…"
   },
   {
-   "source": "X @elonmusk",
-   "title": "Payola",
-   "url": "https://x.com/elonmusk/status/2129476414072402287",
-   "ts": 1796541715,
-   "desc": "Payola"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "Yeah",
-   "url": "https://x.com/elonmusk/status/2129475674222317961",
-   "ts": 1796541539,
-   "desc": "Yeah"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "Try 𝕏 Money",
-   "url": "https://x.com/elonmusk/status/2129475483335115040",
-   "ts": 1796541493,
-   "desc": "Try 𝕏 Money"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @Eric_Schmitt: As more USAID files are released and you see the ridiculous ways they worked with NGOs to waste your tax dollars, remembe…",
-   "url": "https://x.com/elonmusk/status/2129474868416741846",
-   "ts": 1796541347,
-   "desc": "RT @Eric_Schmitt: As more USAID files are released and you see the ridiculous ways they worked with NGOs to waste your tax dollars, remembe…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @dhh: Essential analysis of our times.",
-   "url": "https://x.com/elonmusk/status/2129474681707299123",
-   "ts": 1796541302,
-   "desc": "RT @dhh: Essential analysis of our times."
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @tyler: 🤯 https://t.co/bdKnJNA8pL",
-   "url": "https://x.com/elonmusk/status/2129474616636928344",
-   "ts": 1796541286,
-   "desc": "RT @tyler: 🤯 https://t.co/bdKnJNA8pL"
+   "source": "X @sama",
+   "title": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+   "url": "https://x.com/sama/status/2129644484980085159",
+   "ts": 1796581786,
+   "desc": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!"
   },
   {
    "source": "X @sama",
@@ -2016,6 +2023,13 @@
    "url": "https://x.com/sama/status/2124887162206495228",
    "ts": 1795447552,
    "desc": "Jensen!"
+  },
+  {
+   "source": "X @RayDalio",
+   "title": "When considering an issue or situation, there should be two levels of discussion: the case at hand and the relevant principles that help you decide how the machine should work.  You need to clearly navigate between these levels in order to handle the",
+   "url": "https://x.com/RayDalio/status/2129639419837612087",
+   "ts": 1796580579,
+   "desc": "When considering an issue or situation, there should be two levels of discussion: the case at hand and the relevant principles that help you decide how the machine should work.\n\nYou need to clearly navigate between these levels in order to handle the case well, test the effectiveness of your principles, and improve the machine so similar cases will be handled better in the future. #principleofthed"
   },
   {
    "source": "X @RayDalio",
@@ -2149,13 +2163,6 @@
    "url": "https://x.com/RayDalio/status/2124252813215854781",
    "ts": 1795296312,
    "desc": "Being open-minded is much more important than being bright or smart. \n\nNo matter how much they know, closed-minded people will waste your time. \n\nIf you must deal with them, recognize that there can be no helping them until they open their minds. #principleoftheday https://t.co/iBrnba25NP"
-  },
-  {
-   "source": "X @RayDalio",
-   "title": "You will have failure if you’re adventurous and pushing the limits. But that failure can be a transformative experience.  I made a terrible mistake in the market, lost everything, and reached the point of needing to borrow money just to cover basic f",
-   "url": "https://x.com/RayDalio/status/2123798441314681248",
-   "ts": 1795187981,
-   "desc": "You will have failure if you’re adventurous and pushing the limits. But that failure can be a transformative experience.\n\nI made a terrible mistake in the market, lost everything, and reached the point of needing to borrow money just to cover basic family expenses.\n\nBut that pain can actually be a great thing, because it changes the entire perspective on decision-making. It provides the exact humi"
   },
   {
    "source": "X @karpathy",
@@ -2649,6 +2656,34 @@
   },
   {
    "source": "X @ylecun",
+   "title": "RT @zeynep: My NYT piece on the latest encryption rumor freakout.  We do have a problem. But “pacing the frontier” or a “pause” is not the…",
+   "url": "https://x.com/ylecun/status/2129618636553740389",
+   "ts": 1796575624,
+   "desc": "RT @zeynep: My NYT piece on the latest encryption rumor freakout.\n\nWe do have a problem. But “pacing the frontier” or a “pause” is not the…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @bgurley: Important article from @zeynep in @nytimes. Hope that the government will consider holding the model companies accountable for…",
+   "url": "https://x.com/ylecun/status/2129618488167657686",
+   "ts": 1796575588,
+   "desc": "RT @bgurley: Important article from @zeynep in @nytimes. Hope that the government will consider holding the model companies accountable for…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @ylecun: @vincezanella @JoelKreager @Noahpinion I use those examples to show that current AI is very limited in its ability to apprehend…",
+   "url": "https://x.com/ylecun/status/2129600506486051325",
+   "ts": 1796571301,
+   "desc": "RT @ylecun: @vincezanella @JoelKreager @Noahpinion I use those examples to show that current AI is very limited in its ability to apprehend…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @rohanpaul_ai: This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, agains…",
+   "url": "https://x.com/ylecun/status/2129590152355848444",
+   "ts": 1796568832,
+   "desc": "RT @rohanpaul_ai: This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, agains…"
+  },
+  {
+   "source": "X @ylecun",
    "title": "RT @agentic_ai_lab: 3. AdaJEPA: An Adaptive Latent World Model (Spotlight) @yingwww_ @oumaymabounou @ylecun @mengyer Your world model shoul…",
    "url": "https://x.com/ylecun/status/2129360917099864490",
    "ts": 1796514178,
@@ -2758,34 +2793,6 @@
    "url": "https://x.com/ylecun/status/2128543455286542750",
    "ts": 1796319280,
    "desc": "RT @NVIDIAAI: The value of open models is in the freedom to build on your terms.\n\nResearchers experiment. Developers run models locally. St…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @ebetica: I heard from some folks that they didn't know ESMC was available with permissive commercial terms.  It's under an MIT license!…",
-   "url": "https://x.com/ylecun/status/2128428581831225512",
-   "ts": 1796291892,
-   "desc": "RT @ebetica: I heard from some folks that they didn't know ESMC was available with permissive commercial terms.\n\nIt's under an MIT license!…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @BrianRoemmele: Anthropic: You ain’t got no moat.  And no Amazon did not steal from you.  Tell your investors new stories.  Open source…",
-   "url": "https://x.com/ylecun/status/2128426192944460123",
-   "ts": 1796291323,
-   "desc": "RT @BrianRoemmele: Anthropic: You ain’t got no moat.\n\nAnd no Amazon did not steal from you.\n\nTell your investors new stories.\n\nOpen source…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @FrancoisCame: Confuse. Je crois que le mot juste est : \"nous vivons une époque confuse\" - dans laquelle chacun joue un rôle qui n'est p…",
-   "url": "https://x.com/ylecun/status/2128425619209761214",
-   "ts": 1796291186,
-   "desc": "RT @FrancoisCame: Confuse.\nJe crois que le mot juste est : \"nous vivons une époque confuse\" - dans laquelle chacun joue un rôle qui n'est p…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @vorpal_onchain: Yann LeCun: Scaling LLMs won't produce human-level intelligence, because they have no world model and can't plan  “We'r…",
-   "url": "https://x.com/ylecun/status/2128422383161688130",
-   "ts": 1796290414,
-   "desc": "RT @vorpal_onchain: Yann LeCun: Scaling LLMs won't produce human-level intelligence, because they have no world model and can't plan\n\n“We'r…"
   },
   {
    "source": "X @AndrewYNg",
@@ -3146,6 +3153,13 @@
   },
   {
    "source": "X @natolambert",
+   "title": "Releasing recovered base models could be very influential to research communities. I didn’t know this was possible.",
+   "url": "https://x.com/natolambert/status/2129573240477814930",
+   "ts": 1796564800,
+   "desc": "Releasing recovered base models could be very influential to research communities. I didn’t know this was possible."
+  },
+  {
+   "source": "X @natolambert",
    "title": "I want to see the pretraining plots but evaluating GPT on Anthropic’s codebase and Claude on OpenAI’s codebase.",
    "url": "https://x.com/natolambert/status/2129296524697805294",
    "ts": 1796498826,
@@ -3241,13 +3255,6 @@
    "url": "https://x.com/natolambert/status/2127836837922340901",
    "ts": 1796150810,
    "desc": "I’ve been saying that on-prem deployments aren’t a lasting business model for open weights bc anthropic/openai in principle can do this too. I just didn’t expect them to move to this market in 2026!"
-  },
-  {
-   "source": "X @natolambert",
-   "title": "All this investment into scaling RL and we're still using REINFORCE, the o.g. algorithm from 1992 and GRPO, the major innovation that everyone wants to move away from bc it guzzles too much compute.",
-   "url": "https://x.com/natolambert/status/2127756889463173311",
-   "ts": 1796131748,
-   "desc": "All this investment into scaling RL and we're still using REINFORCE, the o.g. algorithm from 1992 and GRPO, the major innovation that everyone wants to move away from bc it guzzles too much compute."
   },
   {
    "source": "X @thsottiaux",
@@ -3748,87 +3755,52 @@
   },
   {
    "source": "HN",
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "ts": 1796400011,
-   "desc": "986 points"
-  },
-  {
-   "source": "HN",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "ts": 1796391338,
-   "desc": "614 points"
-  },
-  {
-   "source": "HN",
    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
    "url": "https://andonlabs.com/evals/mmm-bench",
    "ts": 1796432570,
-   "desc": "270 points"
+   "desc": "279 points"
   },
   {
    "source": "HN",
    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
    "ts": 1796505656,
-   "desc": "179 points"
+   "desc": "197 points"
   },
   {
    "source": "HN",
    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
    "ts": 1796480629,
-   "desc": "137 points"
-  },
-  {
-   "source": "HN",
-   "title": "Ask HN: What non-AI products are you working on?",
-   "url": "https://news.ycombinator.com/item?id=50760079",
-   "ts": 1796388747,
-   "desc": "85 points"
+   "desc": "150 points"
   },
   {
    "source": "HN",
    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
    "ts": 1796484847,
-   "desc": "81 points"
+   "desc": "82 points"
   },
   {
    "source": "HN",
    "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
    "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
    "ts": 1796490267,
-   "desc": "57 points"
+   "desc": "60 points"
   },
   {
    "source": "HN",
-   "title": "Who is accountable for the acts of AI systems?",
-   "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-   "ts": 1796412057,
-   "desc": "56 points"
-  },
-  {
-   "source": "HN",
-   "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "ts": 1796409847,
-   "desc": "52 points"
+   "title": "Time to Replace the Managers with AI?",
+   "url": "https://openexecutive.ai",
+   "ts": 1796529508,
+   "desc": "47 points"
   },
   {
    "source": "HN",
    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
    "url": "https://offlaneai.com/",
    "ts": 1796417892,
-   "desc": "36 points"
-  },
-  {
-   "source": "HN",
-   "title": "AI Victory Conditions",
-   "url": "https://cottageindustry.ai/p/victory-conditions",
-   "ts": 1796402552,
-   "desc": "35 points"
+   "desc": "39 points"
   },
   {
    "source": "HN",
@@ -3839,31 +3811,31 @@
   },
   {
    "source": "HN",
-   "title": "AI may not be a bubble. But the way we're financing it might be",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-   "ts": 1796415800,
-   "desc": "28 points"
+   "title": "Ask HN: Are PRs still the right way to review AI written code?",
+   "url": "https://news.ycombinator.com/item?id=50780860",
+   "ts": 1796530094,
+   "desc": "23 points"
   },
   {
    "source": "HN",
-   "title": "Time to Replace the Managers with AI?",
-   "url": "https://openexecutive.ai",
-   "ts": 1796529508,
-   "desc": "24 points"
+   "title": "Six Experts on Reclaiming AI for the Public Good",
+   "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+   "ts": 1796522656,
+   "desc": "23 points"
+  },
+  {
+   "source": "HN",
+   "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+   "url": "https://opsh.dev/",
+   "ts": 1796577626,
+   "desc": "21 points"
   },
   {
    "source": "HN",
    "title": "AI is to academic research what the tractor was to farming",
    "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
    "ts": 1796497897,
-   "desc": "19 points"
-  },
-  {
-   "source": "HN",
-   "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
-   "url": "https://turaen.com/",
-   "ts": 1796389547,
-   "desc": "17 points"
+   "desc": "21 points"
   },
   {
    "source": "HN",
@@ -3874,44 +3846,37 @@
   },
   {
    "source": "HN",
-   "title": "Six Experts on Reclaiming AI for the Public Good",
-   "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
-   "ts": 1796522656,
-   "desc": "17 points"
-  },
-  {
-   "source": "HN",
-   "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
-   "url": "https://news.ycombinator.com/item?id=50763837",
-   "ts": 1796404929,
-   "desc": "16 points"
-  },
-  {
-   "source": "HN",
    "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
    "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
    "ts": 1796523960,
-   "desc": "15 points"
-  },
-  {
-   "source": "HN",
-   "title": "Ask HN: Are PRs still the right way to review AI written code?",
-   "url": "https://news.ycombinator.com/item?id=50780860",
-   "ts": 1796530094,
-   "desc": "14 points"
+   "desc": "16 points"
   },
   {
    "source": "HN",
    "title": "Air France Crew Told to Track Passengers Who Didn't Eat or Drink",
    "url": "https://onemileatatime.com/news/air-france-crew-told-secretly-track-passengers-didnt-eat-drink/",
    "ts": 1796520213,
-   "desc": "14 points"
+   "desc": "15 points"
+  },
+  {
+   "source": "HN",
+   "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+   "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
+   "ts": 1796509688,
+   "desc": "15 points"
   },
   {
    "source": "HN",
    "title": "Port your codebase to Rust with AI coding agents",
    "url": "https://github.com/erkamyaman/rust-anything",
    "ts": 1796423407,
+   "desc": "13 points"
+  },
+  {
+   "source": "HN",
+   "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+   "url": "https://arxiv.org/abs/2612.02638",
+   "ts": 1796492054,
    "desc": "13 points"
   },
   {
@@ -3930,17 +3895,17 @@
   },
   {
    "source": "HN",
-   "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
-   "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
-   "ts": 1796509688,
+   "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
+   "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
+   "ts": 1796567442,
    "desc": "12 points"
   },
   {
    "source": "HN",
-   "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
-   "url": "https://arxiv.org/abs/2612.02638",
-   "ts": 1796492054,
-   "desc": "12 points"
+   "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+   "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
+   "ts": 1796528370,
+   "desc": "11 points"
   },
   {
    "source": "HN",
@@ -3955,6 +3920,48 @@
    "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
    "ts": 1796439767,
    "desc": "9 points"
+  },
+  {
+   "source": "HN",
+   "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+   "url": "https://github.com/nichochar/ari",
+   "ts": 1796509573,
+   "desc": "9 points"
+  },
+  {
+   "source": "HN",
+   "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+   "url": "https://uikits.tech",
+   "ts": 1796449189,
+   "desc": "9 points"
+  },
+  {
+   "source": "HN",
+   "title": "Ask HN: AI was supposed to give us time to think, do you have it?",
+   "url": "https://news.ycombinator.com/item?id=50775759",
+   "ts": 1796492030,
+   "desc": "8 points"
+  },
+  {
+   "source": "HN",
+   "title": "Europe ain't gonna make it",
+   "url": "https://scottlocklin.substack.com/p/europe-aint-gonna-make-it",
+   "ts": 1796539116,
+   "desc": "8 points"
+  },
+  {
+   "source": "HN",
+   "title": "Centralized AI Games, Centralized AI Prizes",
+   "url": "https://www.pond.is/p/centralized-ai-games-centralized",
+   "ts": 1796520679,
+   "desc": "8 points"
+  },
+  {
+   "source": "HN",
+   "title": "The human centipede that is AI Twitter",
+   "url": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter",
+   "ts": 1796439687,
+   "desc": "8 points"
   }
  ]
 }
