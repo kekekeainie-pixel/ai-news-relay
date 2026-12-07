@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T20:50:42.119413+00:00",
- "count": 562,
+ "generated_at": "2026-12-07T08:48:02.001642+00:00",
+ "count": 556,
  "stats": [
   {
    "source": "X (自建客户端)",
-   "count": 492,
+   "count": 486,
    "note": "49 账号"
   },
   {
@@ -1109,6 +1109,20 @@
   },
   {
    "source": "X @MiniMax_AI",
+   "title": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.    At MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizati",
+   "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+   "ts": 1796614551,
+   "desc": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.  \n\nAt MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long agent run goes into attention. The KV cache still takes up too much space.  \n\nSo we built MFlashKV to offload most of t"
+  },
+  {
+   "source": "X @MiniMax_AI",
+   "title": "RT @RyanLeeMiniMax: Today we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs.  Estimated cost per GB •…",
+   "url": "https://x.com/MiniMax_AI/status/2129743082510033140",
+   "ts": 1796605294,
+   "desc": "RT @RyanLeeMiniMax: Today we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs.\n\nEstimated cost per GB\n•…"
+  },
+  {
+   "source": "X @MiniMax_AI",
    "title": "RT @RyanLeeMiniMax: 📊 Introducing Finance Last Exam v1.0.  https://t.co/v2V1mkRYIc  Across 8 frontier models, the average short-brief score…",
    "url": "https://x.com/MiniMax_AI/status/2129443523787399463",
    "ts": 1796533873,
@@ -1218,13 +1232,6 @@
    "url": "https://x.com/MiniMax_AI/status/2128516697971957895",
    "ts": 1796312901,
    "desc": "RT @ValsAI: MiniMax M4 is the new #1 open-weight model on the Vals Index, up 9.9 points from MiniMax M3.1 Flash and 0.8 points above Kimi K…"
-  },
-  {
-   "source": "X @MiniMax_AI",
-   "title": "RT @aimlapi: MiniMax H3 is 40% off on AI/ML API 🔥  @MiniMax_AI's open-weight video model for $0.55 per generation. Native 2K with stereo so…",
-   "url": "https://x.com/MiniMax_AI/status/2128500513423647133",
-   "ts": 1796309042,
-   "desc": "RT @aimlapi: MiniMax H3 is 40% off on AI/ML API 🔥\n\n@MiniMax_AI's open-weight video model for $0.55 per generation. Native 2K with stereo so…"
   },
   {
    "source": "X @Zai_org",
@@ -1676,6 +1683,20 @@
   },
   {
    "source": "X @commandcodeai",
+   "title": "SubQ Savant 1.4 is now FREE in Command Code.  - 4M token context - Multimodal (text, image) - Long context reasoning  Available for all plans + MOAT members.",
+   "url": "https://x.com/CommandCodeAI/status/2129842659992977504",
+   "ts": 1796629035,
+   "desc": "SubQ Savant 1.4 is now FREE in Command Code.\n\n- 4M token context\n- Multimodal (text, image)\n- Long context reasoning\n\nAvailable for all plans + MOAT members."
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "V5 or V4.2",
+   "url": "https://x.com/CommandCodeAI/status/2129683637813539298",
+   "ts": 1796591121,
+   "desc": "V5 or V4.2"
+  },
+  {
+   "source": "X @commandcodeai",
    "title": "RT @CommandCodeAI: SubQ Savant 1.4 is now live in Command Code.  - 4M context (first of its kind) - 20x cheaper than Sonnet - Available all…",
    "url": "https://x.com/CommandCodeAI/status/2129645714011828240",
    "ts": 1796582079,
@@ -1717,214 +1738,144 @@
    "desc": "RT @CommandCodeAI: MOAT members getting more cheaper tokens.\n\n$5/mo gives you access to wholesale price.\n\nThree new model discounts are now…"
   },
   {
-   "source": "X @commandcodeai",
-   "title": "Tinsel Alpha is now live and free in Command Code.  - 1M token context - Multimodal support - Good at code edits &amp; tool calls  Available for all plans but region limited.",
-   "url": "https://x.com/CommandCodeAI/status/2129231752799695162",
-   "ts": 1796483383,
-   "desc": "Tinsel Alpha is now live and free in Command Code.\n\n- 1M token context\n- Multimodal support\n- Good at code edits &amp; tool calls\n\nAvailable for all plans but region limited."
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "Flint 1.1 is now FREE in Command Code.  - 1000 requests/day - 262K token context window - 39.8B total, 2.5B active params  Available for all plans + MOAT members.",
-   "url": "https://x.com/CommandCodeAI/status/2129036883749732859",
-   "ts": 1796436923,
-   "desc": "Flint 1.1 is now FREE in Command Code.\n\n- 1000 requests/day\n- 262K token context window\n- 39.8B total, 2.5B active params\n\nAvailable for all plans + MOAT members."
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "GLM-5.4 now 25% off for all MOAT members.",
-   "url": "https://x.com/CommandCodeAI/status/2128888163498360845",
-   "ts": 1796401465,
-   "desc": "GLM-5.4 now 25% off for all MOAT members."
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: MiniMax-M4 renders 2.5x faster with our tool repairs.  Built this Snow Globe with /design. - $1.59 cost - 75% fewer erro…",
-   "url": "https://x.com/CommandCodeAI/status/2128741664751841377",
-   "ts": 1796366537,
-   "desc": "RT @CommandCodeAI: MiniMax-M4 renders 2.5x faster with our tool repairs.\n\nBuilt this Snow Globe with /design.\n- $1.59 cost\n- 75% fewer erro…"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "Beam 1.0 Contributor is now FREE in Command Code.  - 1000 reqs/day - 1M token context window - For all plans + MOAT members  Try it now!",
-   "url": "https://x.com/CommandCodeAI/status/2128702119431819432",
-   "ts": 1796357109,
-   "desc": "Beam 1.0 Contributor is now FREE in Command Code.\n\n- 1000 reqs/day\n- 1M token context window\n- For all plans + MOAT members\n\nTry it now!"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: MiniMax-M4 now live in Command Code GOAT.  - 1M token context - 2.74T total, 66B active params - Multimodal with reasoni…",
-   "url": "https://x.com/CommandCodeAI/status/2128693000197046752",
-   "ts": 1796354935,
-   "desc": "RT @CommandCodeAI: MiniMax-M4 now live in Command Code GOAT.\n\n- 1M token context\n- 2.74T total, 66B active params\n- Multimodal with reasoni…"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "MiniMax-M4 renders 2.5x faster with our tool repairs.  Built this Snow Globe with /design. - $1.59 cost - 75% fewer errors - 2.5x fast rendering https://t.co/NutvNUHKwd",
-   "url": "https://x.com/CommandCodeAI/status/2128615551941652583",
-   "ts": 1796336470,
-   "desc": "MiniMax-M4 renders 2.5x faster with our tool repairs.\n\nBuilt this Snow Globe with /design.\n- $1.59 cost\n- 75% fewer errors\n- 2.5x fast rendering https://t.co/NutvNUHKwd"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "RT @MiniMax_AI: M4 is live in Command Code GOAT.   During training, Tree-MSA computes shared subagent prefixes once per packed sequence, yi…",
-   "url": "https://x.com/CommandCodeAI/status/2128610176085459082",
-   "ts": 1796335188,
-   "desc": "RT @MiniMax_AI: M4 is live in Command Code GOAT. \n\nDuring training, Tree-MSA computes shared subagent prefixes once per packed sequence, yi…"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "SubQ Savant 1.4 is now live in Command Code.  - 4M context (first of its kind) - 20x cheaper than Sonnet - Available all plans &amp; MOAT members",
-   "url": "https://x.com/CommandCodeAI/status/2128563256860320107",
-   "ts": 1796324001,
-   "desc": "SubQ Savant 1.4 is now live in Command Code.\n\n- 4M context (first of its kind)\n- 20x cheaper than Sonnet\n- Available all plans &amp; MOAT members"
-  },
-  {
-   "source": "X @commandcodeai",
-   "title": "yet another exciting new open model launching soon!!",
-   "url": "https://x.com/CommandCodeAI/status/2128293461912900040",
-   "ts": 1796259677,
-   "desc": "yet another exciting new open model launching soon!!"
+   "source": "X @elonmusk",
+   "title": "I hope so",
+   "url": "https://x.com/elonmusk/status/2129840845641932826",
+   "ts": 1796628602,
+   "desc": "I hope so"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @brivael: Bill Gates will go down as the biggest net negative in human history.  And Steve Jobs saw it back in 1995.  \"The only problem…",
-   "url": "https://x.com/elonmusk/status/2129659104264376583",
-   "ts": 1796585272,
-   "desc": "RT @brivael: Bill Gates will go down as the biggest net negative in human history.\n\nAnd Steve Jobs saw it back in 1995.\n\n\"The only problem…"
+   "title": "RT @firesidealpha: Elon Musk on why prosperous countries stop having babies: \"the opportunities for hedonism increase\"  ELON MUSK: \"The Uni…",
+   "url": "https://x.com/elonmusk/status/2129839806494699852",
+   "ts": 1796628355,
+   "desc": "RT @firesidealpha: Elon Musk on why prosperous countries stop having babies: \"the opportunities for hedonism increase\"\n\nELON MUSK: \"The Uni…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @ArthurMacwaters: hall of fame post https://t.co/Ra0nTUpCks",
-   "url": "https://x.com/elonmusk/status/2129659058160345591",
-   "ts": 1796585261,
-   "desc": "RT @ArthurMacwaters: hall of fame post https://t.co/Ra0nTUpCks"
+   "title": "RT @cb_doge: ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public.  “If you put money in SpaceX and Tesla…",
+   "url": "https://x.com/elonmusk/status/2129838913657454698",
+   "ts": 1796628142,
+   "desc": "RT @cb_doge: ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public.\n\n“If you put money in SpaceX and Tesla…"
   },
   {
    "source": "X @elonmusk",
-   "title": "💯",
-   "url": "https://x.com/elonmusk/status/2129657498298675302",
-   "ts": 1796584889,
-   "desc": "💯"
+   "title": "𝕏 is the only platform that matters for serious issues",
+   "url": "https://x.com/elonmusk/status/2129838721851679071",
+   "ts": 1796628096,
+   "desc": "𝕏 is the only platform that matters for serious issues"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver Cybertrucks in a year",
-   "url": "https://x.com/elonmusk/status/2129657428526379467",
-   "ts": 1796584872,
-   "desc": "RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver Cybertrucks in a year"
+   "title": "RT @XFreeze: Starlink has ended the need for a THREE-HOUR mountain climb just to make a phone call for remote communities in Papua New Guin…",
+   "url": "https://x.com/elonmusk/status/2129838413721502137",
+   "ts": 1796628022,
+   "desc": "RT @XFreeze: Starlink has ended the need for a THREE-HOUR mountain climb just to make a phone call for remote communities in Papua New Guin…"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @BollFILMS: USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and ot…",
-   "url": "https://x.com/elonmusk/status/2129656609173299392",
-   "ts": 1796584677,
-   "desc": "RT @BollFILMS: USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and ot…"
+   "title": "RT @Timcast: Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming  I sat down with Elon Musk to discuss the AI singularity…",
+   "url": "https://x.com/elonmusk/status/2129838093997850745",
+   "ts": 1796627946,
+   "desc": "RT @Timcast: Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming\n\nI sat down with Elon Musk to discuss the AI singularity…"
   },
   {
    "source": "X @elonmusk",
-   "title": "💯",
-   "url": "https://x.com/elonmusk/status/2129656245493592539",
-   "ts": 1796584590,
-   "desc": "💯"
+   "title": "RT @TheCaptainEli: I have watched Elon Musk go after these people for years. Look at how it ended.  Pedro Sánchez. In February Elon called…",
+   "url": "https://x.com/elonmusk/status/2129837708906504526",
+   "ts": 1796627854,
+   "desc": "RT @TheCaptainEli: I have watched Elon Musk go after these people for years. Look at how it ended.\n\nPedro Sánchez. In February Elon called…"
   },
   {
    "source": "X @elonmusk",
-   "title": "Really? Wow",
-   "url": "https://x.com/elonmusk/status/2129655971689472192",
-   "ts": 1796584525,
-   "desc": "Really? Wow"
+   "title": "RT @wholemars: I don’t think people realize how much anger and resistance the Tesla team faced  building Robotaxi.   So many smug morons we…",
+   "url": "https://x.com/elonmusk/status/2129837542828597369",
+   "ts": 1796627815,
+   "desc": "RT @wholemars: I don’t think people realize how much anger and resistance the Tesla team faced  building Robotaxi. \n\nSo many smug morons we…"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @BillboardChris: Grok Bot is currently going through all my credit card accounts, bank accounts, and emails to find every expense possib…",
+   "url": "https://x.com/elonmusk/status/2129837466358038851",
+   "ts": 1796627797,
+   "desc": "RT @BillboardChris: Grok Bot is currently going through all my credit card accounts, bank accounts, and emails to find every expense possib…"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "Ron Perlman is a mensch. Bravo!",
+   "url": "https://x.com/elonmusk/status/2129837368693698896",
+   "ts": 1796627773,
+   "desc": "Ron Perlman is a mensch. Bravo!"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "Communism was not just breadlines, it was also ugly shoes that didn’t fit you 😩",
+   "url": "https://x.com/elonmusk/status/2129836102353662381",
+   "ts": 1796627471,
+   "desc": "Communism was not just breadlines, it was also ugly shoes that didn’t fit you 😩"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @dnapway: Elon Musk responds to people who say his timelines are always off: \"I might be late, but I always deliver\"  “I've actually bee…",
+   "url": "https://x.com/elonmusk/status/2129826744849113104",
+   "ts": 1796625240,
+   "desc": "RT @dnapway: Elon Musk responds to people who say his timelines are always off: \"I might be late, but I always deliver\"\n\n“I've actually bee…"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "Well done!",
+   "url": "https://x.com/elonmusk/status/2129826412575990047",
+   "ts": 1796625161,
+   "desc": "Well done!"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @ArthurMacwaters: think about how insane it is that this is a real video.   there has quite literally never been a better time to be ali…",
+   "url": "https://x.com/elonmusk/status/2129824750021296305",
+   "ts": 1796624765,
+   "desc": "RT @ArthurMacwaters: think about how insane it is that this is a real video. \n\nthere has quite literally never been a better time to be ali…"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @dnapway: Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.”  \"My mind is a storm, and…",
+   "url": "https://x.com/elonmusk/status/2129824694329074010",
+   "ts": 1796624752,
+   "desc": "RT @dnapway: Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.”\n\n\"My mind is a storm, and…"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @SpaceBasedFox: Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regular…",
+   "url": "https://x.com/elonmusk/status/2129803538402308571",
+   "ts": 1796619708,
+   "desc": "RT @SpaceBasedFox: Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regular…"
   },
   {
    "source": "X @elonmusk",
    "title": "True",
-   "url": "https://x.com/elonmusk/status/2129639789695791521",
-   "ts": 1796580667,
+   "url": "https://x.com/elonmusk/status/2129803072167924199",
+   "ts": 1796619596,
    "desc": "True"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @XFreeze: Elon Musk on the harsh reality of philanthropy and the illusion of goodness:  “I agree with love of humanity, and I think we s…",
-   "url": "https://x.com/elonmusk/status/2129619648366653596",
-   "ts": 1796575865,
-   "desc": "RT @XFreeze: Elon Musk on the harsh reality of philanthropy and the illusion of goodness:\n\n“I agree with love of humanity, and I think we s…"
+   "title": "RT @KanekoaTheGreat: Elon Musk says Tesla will let drivers go from driving for Uber to owning a fleet of self-driving cars:  \"With Grok Bot…",
+   "url": "https://x.com/elonmusk/status/2129778811273453657",
+   "ts": 1796613812,
+   "desc": "RT @KanekoaTheGreat: Elon Musk says Tesla will let drivers go from driving for Uber to owning a fleet of self-driving cars:\n\n\"With Grok Bot…"
   },
   {
    "source": "X @elonmusk",
-   "title": "Hypocrite Hamilton",
-   "url": "https://x.com/elonmusk/status/2129619553705480507",
-   "ts": 1796575842,
-   "desc": "Hypocrite Hamilton"
+   "title": "Yeah",
+   "url": "https://x.com/elonmusk/status/2129778726313271540",
+   "ts": 1796613792,
+   "desc": "Yeah"
   },
   {
    "source": "X @elonmusk",
-   "title": "RT @cb_doge: \"𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online,…",
-   "url": "https://x.com/elonmusk/status/2129619476031086791",
-   "ts": 1796575824,
-   "desc": "RT @cb_doge: \"𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online,…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "Yeah, that’s real",
-   "url": "https://x.com/elonmusk/status/2129619436193685625",
-   "ts": 1796575814,
-   "desc": "Yeah, that’s real"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @satyanadella: https://t.co/D6jiYnvajA",
-   "url": "https://x.com/elonmusk/status/2129618586188857504",
-   "ts": 1796575612,
-   "desc": "RT @satyanadella: https://t.co/D6jiYnvajA"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @SERobinsonJr: Last nights SpaceX Starbase Christmas Party https://t.co/1o8px4QXTE",
-   "url": "https://x.com/elonmusk/status/2129618446866681922",
-   "ts": 1796575578,
-   "desc": "RT @SERobinsonJr: Last nights SpaceX Starbase Christmas Party https://t.co/1o8px4QXTE"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @KatieMiller: President Obama appointed Rajiv Shah to be USAID Administrator in 2009.   He ran agricultural development at the Gates Fou…",
-   "url": "https://x.com/elonmusk/status/2129618341237338609",
-   "ts": 1796575553,
-   "desc": "RT @KatieMiller: President Obama appointed Rajiv Shah to be USAID Administrator in 2009. \n\nHe ran agricultural development at the Gates Fou…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @neontaster: Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not t…",
-   "url": "https://x.com/elonmusk/status/2129618298073465290",
-   "ts": 1796575543,
-   "desc": "RT @neontaster: Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not t…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "Was surprising to learn that Gates does not understand technology and he doesn’t even try",
-   "url": "https://x.com/elonmusk/status/2129616860215676983",
-   "ts": 1796575200,
-   "desc": "Was surprising to learn that Gates does not understand technology and he doesn’t even try"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "USAID was a slush fund for Bill Gates",
-   "url": "https://x.com/elonmusk/status/2129616421529477139",
-   "ts": 1796575095,
-   "desc": "USAID was a slush fund for Bill Gates"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @cb_doge: BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵  • Around 3,…",
-   "url": "https://x.com/elonmusk/status/2129616083774501246",
-   "ts": 1796575015,
-   "desc": "RT @cb_doge: BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵\n\n• Around 3,…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @BrianRoemmele: Dear @SpaceXSI @Grok Bot team (@mattyp),  First, thank you for Grok Bot. Nothing else in its class comes close, and it's…",
-   "url": "https://x.com/elonmusk/status/2129509545307160979",
-   "ts": 1796549614,
-   "desc": "RT @BrianRoemmele: Dear @SpaceXSI @Grok Bot team (@mattyp),\n\nFirst, thank you for Grok Bot. Nothing else in its class comes close, and it's…"
+   "title": "RT @firesidealpha: Elon Musk says Karl Marx \"was like a trust fund kid\" who never had to get a real job, and it's relatively rare to find s…",
+   "url": "https://x.com/elonmusk/status/2129775474633298285",
+   "ts": 1796613017,
+   "desc": "RT @firesidealpha: Elon Musk says Karl Marx \"was like a trust fund kid\" who never had to get a real job, and it's relatively rare to find s…"
   },
   {
    "source": "X @sama",
@@ -2425,6 +2376,13 @@
   },
   {
    "source": "X @demishassabis",
+   "title": "RT @dhh: I'd casually estimate the value of my $200/month Gemini Ultra sub to be at least a million dollars. Until recently, $1m would have…",
+   "url": "https://x.com/demishassabis/status/2129725647862091948",
+   "ts": 1796601137,
+   "desc": "RT @dhh: I'd casually estimate the value of my $200/month Gemini Ultra sub to be at least a million dollars. Until recently, $1m would have…"
+  },
+  {
+   "source": "X @demishassabis",
    "title": "RT @_mohansolo: Antigravity is growing quickly, just hit 5 million weekly active users 🚀  Resetting Gemini quota for everyone!  Once again,…",
    "url": "https://x.com/demishassabis/status/2129355455936037050",
    "ts": 1796512876,
@@ -2443,6 +2401,13 @@
    "url": "https://x.com/demishassabis/status/2129024073707770289",
    "ts": 1796433869,
    "desc": "RT @sundarpichai: Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50%…"
+  },
+  {
+   "source": "X @demishassabis",
+   "title": "This was the original formulation of the DeepMind mission when we founded it in back 2010!",
+   "url": "https://x.com/demishassabis/status/2128793286521614719",
+   "ts": 1796378845,
+   "desc": "This was the original formulation of the DeepMind mission when we founded it in back 2010!"
   },
   {
    "source": "X @demishassabis",
@@ -2550,13 +2515,6 @@
    "desc": "RT @_mohansolo: Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them…"
   },
   {
-   "source": "X @demishassabis",
-   "title": "Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety &amp; security standards are critical to manage potential risks while unlocking AI’s incredible potential. Looking forward to working with governments to",
-   "url": "https://x.com/demishassabis/status/2127511081652568507",
-   "ts": 1796073143,
-   "desc": "Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety &amp; security standards are critical to manage potential risks while unlocking AI’s incredible potential. Looking forward to working with governments to get this balance right."
-  },
-  {
    "source": "X @sundarpichai",
    "title": "I will be enjoying my reset too!!!!",
    "url": "https://x.com/sundarpichai/status/2129340863381942277",
@@ -2656,6 +2614,55 @@
   },
   {
    "source": "X @ylecun",
+   "title": "RT @nyutandon: Professor Ludovic Righetti and colleagues at the NYU Center for Robotics and Embodied Intelligence developed MABEL, an open-…",
+   "url": "https://x.com/ylecun/status/2129847132517511295",
+   "ts": 1796630101,
+   "desc": "RT @nyutandon: Professor Ludovic Righetti and colleagues at the NYU Center for Robotics and Embodied Intelligence developed MABEL, an open-…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @RandytheReal: The humanoid robotics industry is waking up to a $100B mistake. UC Berkeley legend Jitendra Malik just said the quiet par…",
+   "url": "https://x.com/ylecun/status/2129837998808162575",
+   "ts": 1796627924,
+   "desc": "RT @RandytheReal: The humanoid robotics industry is waking up to a $100B mistake. UC Berkeley legend Jitendra Malik just said the quiet par…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @Francois_Cherix: L’ignorant croit que le soutien de l’Ukraine le ruine. L’égoïste dit que chaque euro versé est de trop. L’idiot pense…",
+   "url": "https://x.com/ylecun/status/2129745732823588870",
+   "ts": 1796605926,
+   "desc": "RT @Francois_Cherix: L’ignorant croit que le soutien de l’Ukraine le ruine. L’égoïste dit que chaque euro versé est de trop. L’idiot pense…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @noahatwhere: https://t.co/sh1M0XVsHR",
+   "url": "https://x.com/ylecun/status/2129743256913408288",
+   "ts": 1796605335,
+   "desc": "RT @noahatwhere: https://t.co/sh1M0XVsHR"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @LarryBoorstein: Nothing Elon Musk has done or may do for the rest of his life -- including rocketry, self driving cars, robots, devices…",
+   "url": "https://x.com/ylecun/status/2129727159941964187",
+   "ts": 1796601498,
+   "desc": "RT @LarryBoorstein: Nothing Elon Musk has done or may do for the rest of his life -- including rocketry, self driving cars, robots, devices…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @sleepy0x13: Anthropic 的末日营销已经恶劣到连硅谷投资人都开始呼吁美国政府介入了，再这么搞下去，甚至可能引发一场战争。  今天，Benchmark 前合伙人、硅谷知名投资人 Bill Gurley 公开呼吁政府追究大模型公司利用新闻稿和博客制造社会混…",
+   "url": "https://x.com/ylecun/status/2129725253366501479",
+   "ts": 1796601043,
+   "desc": "RT @sleepy0x13: Anthropic 的末日营销已经恶劣到连硅谷投资人都开始呼吁美国政府介入了，再这么搞下去，甚至可能引发一场战争。\n\n今天，Benchmark 前合伙人、硅谷知名投资人 Bill Gurley 公开呼吁政府追究大模型公司利用新闻稿和博客制造社会混…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @randall_balestr: Eager to hear from this incredible trio of world modeling experts! All concerned by the same underlying question, but…",
+   "url": "https://x.com/ylecun/status/2129683747263905959",
+   "ts": 1796591147,
+   "desc": "RT @randall_balestr: Eager to hear from this incredible trio of world modeling experts! All concerned by the same underlying question, but…"
+  },
+  {
+   "source": "X @ylecun",
    "title": "RT @zeynep: My NYT piece on the latest encryption rumor freakout.  We do have a problem. But “pacing the frontier” or a “pause” is not the…",
    "url": "https://x.com/ylecun/status/2129618636553740389",
    "ts": 1796575624,
@@ -2744,55 +2751,6 @@
    "url": "https://x.com/ylecun/status/2129219076115292584",
    "ts": 1796480361,
    "desc": "RT @EugeneVinitsky: Today we’re releasing OpenGigaflow: the first open-source simulator and trained agents that are zero-shot near-SOTA on…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @vorpal_onchain: Yann LeCun: We mistake fluent language for intelligence, and this LLM generation is wrong just like the ones before it…",
-   "url": "https://x.com/ylecun/status/2129212340448919669",
-   "ts": 1796478755,
-   "desc": "RT @vorpal_onchain: Yann LeCun: We mistake fluent language for intelligence, and this LLM generation is wrong just like the ones before it…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @EmpiricEarth: From the model’s design to its safety benchmarks, Self Drive News breaks down the BADAS 3.0 release and how developers ca…",
-   "url": "https://x.com/ylecun/status/2128714309702148122",
-   "ts": 1796360015,
-   "desc": "RT @EmpiricEarth: From the model’s design to its safety benchmarks, Self Drive News breaks down the BADAS 3.0 release and how developers ca…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @sirbayes: 100%. Intelligence is over-rated (in the sense that for most problems the bottleneck lies elsewhere).",
-   "url": "https://x.com/ylecun/status/2128644476365369758",
-   "ts": 1796343366,
-   "desc": "RT @sirbayes: 100%. Intelligence is over-rated (in the sense that for most problems the bottleneck lies elsewhere)."
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @askalphaxiv: Can JEPA learn a map of the world without explicit supervision?  Come join us for this AI4Science talk, where Mengye Ren (…",
-   "url": "https://x.com/ylecun/status/2128622618102149626",
-   "ts": 1796338154,
-   "desc": "RT @askalphaxiv: Can JEPA learn a map of the world without explicit supervision?\n\nCome join us for this AI4Science talk, where Mengye Ren (…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @gladstein: My new essay in the Journal of Democracy:  Why Open-Weight AI Models are Critical for Freedom  https://t.co/WPosOB2COR https…",
-   "url": "https://x.com/ylecun/status/2128572275876405711",
-   "ts": 1796326152,
-   "desc": "RT @gladstein: My new essay in the Journal of Democracy:\n\nWhy Open-Weight AI Models are Critical for Freedom\n\nhttps://t.co/WPosOB2COR https…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @NYUDataScience: A new world model plans the path of a car with no trained driving policy, reaching goals 20m away to within 2.8m and ru…",
-   "url": "https://x.com/ylecun/status/2128544910928150990",
-   "ts": 1796319627,
-   "desc": "RT @NYUDataScience: A new world model plans the path of a car with no trained driving policy, reaching goals 20m away to within 2.8m and ru…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @NVIDIAAI: The value of open models is in the freedom to build on your terms.  Researchers experiment. Developers run models locally. St…",
-   "url": "https://x.com/ylecun/status/2128543455286542750",
-   "ts": 1796319280,
-   "desc": "RT @NVIDIAAI: The value of open models is in the freedom to build on your terms.\n\nResearchers experiment. Developers run models locally. St…"
   },
   {
    "source": "X @AndrewYNg",
@@ -3153,6 +3111,27 @@
   },
   {
    "source": "X @natolambert",
+   "title": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers. It feels inevitable that Anthropic has a few years of turmoil downstre",
+   "url": "https://x.com/natolambert/status/2129721933478408347",
+   "ts": 1796600251,
+   "desc": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers. It feels inevitable that Anthropic has a few years of turmoil downstream of leaks, tightens internal comms, and grows up."
+  },
+  {
+   "source": "X @natolambert",
+   "title": "Pretty surreal to read this from a founder of open source. Whether or not it’s directly true, it’s worth knowing that powerful entities have many reasons to take down open source AI and could speed it up, or happily not speak up when it’s happening.",
+   "url": "https://x.com/natolambert/status/2129710976064999872",
+   "ts": 1796597639,
+   "desc": "Pretty surreal to read this from a founder of open source. Whether or not it’s directly true, it’s worth knowing that powerful entities have many reasons to take down open source AI and could speed it up, or happily not speak up when it’s happening."
+  },
+  {
+   "source": "X @natolambert",
+   "title": "\"They have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it.\"  these quotes are so cooked. Yes I COULD solve lots of things if you gave me an answer machine.",
+   "url": "https://x.com/natolambert/status/2129690502526353708",
+   "ts": 1796592758,
+   "desc": "\"They have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it.\"\n\nthese quotes are so cooked. Yes I COULD solve lots of things if you gave me an answer machine."
+  },
+  {
+   "source": "X @natolambert",
    "title": "Releasing recovered base models could be very influential to research communities. I didn’t know this was possible.",
    "url": "https://x.com/natolambert/status/2129573240477814930",
    "ts": 1796564800,
@@ -3234,27 +3213,6 @@
    "url": "https://x.com/natolambert/status/2127930055875793198",
    "ts": 1796173035,
    "desc": "This is progress, but we have a long way to go🫡🇺🇸💯"
-  },
-  {
-   "source": "X @natolambert",
-   "title": "The most reasonable path for American open weights is for hyperscalers like Amazon, Microsoft, meta, Google to release strong models to support their cloud businesses (or products). Pleasant surprise with Ergo today by Amazon!",
-   "url": "https://x.com/natolambert/status/2127927365929972024",
-   "ts": 1796172393,
-   "desc": "The most reasonable path for American open weights is for hyperscalers like Amazon, Microsoft, meta, Google to release strong models to support their cloud businesses (or products). Pleasant surprise with Ergo today by Amazon!"
-  },
-  {
-   "source": "X @natolambert",
-   "title": "RT @sebkrier: In 2010, most of the web ran on insecure HTTP connections: this was an important vulnerability that cybersecurity researchers…",
-   "url": "https://x.com/natolambert/status/2127907268360597586",
-   "ts": 1796167602,
-   "desc": "RT @sebkrier: In 2010, most of the web ran on insecure HTTP connections: this was an important vulnerability that cybersecurity researchers…"
-  },
-  {
-   "source": "X @natolambert",
-   "title": "I’ve been saying that on-prem deployments aren’t a lasting business model for open weights bc anthropic/openai in principle can do this too. I just didn’t expect them to move to this market in 2026!",
-   "url": "https://x.com/natolambert/status/2127836837922340901",
-   "ts": 1796150810,
-   "desc": "I’ve been saying that on-prem deployments aren’t a lasting business model for open weights bc anthropic/openai in principle can do this too. I just didn’t expect them to move to this market in 2026!"
   },
   {
    "source": "X @thsottiaux",
@@ -3545,6 +3503,13 @@
   },
   {
    "source": "Bluesky Simon Willison",
+   "title": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data www.youtube.com/watch?v=nOL3...",
+   "url": "https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j",
+   "ts": 1796594312,
+   "desc": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nwww.youtube.com/watch?v=nOL3..."
+  },
+  {
+   "source": "Bluesky Simon Willison",
    "title": "Today's Datasette Advent calendar entry covers Datasette Agent!  This AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things li",
    "url": "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26",
    "ts": 1796515676,
@@ -3607,11 +3572,11 @@
    "desc": "Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=gRBV..."
   },
   {
-   "source": "Bluesky Simon Willison",
-   "title": "(This is partly a way to force myself to get my reps in at video production, I'm hoping that by the end of a 25 video run I'll be a lot happier to throw something together and put it out there without",
-   "url": "https://bsky.app/profile/simonwillison.net/post/3n3nkdixwqk2m",
-   "ts": 1796172820,
-   "desc": "(This is partly a way to force myself to get my reps in at video production, I'm hoping that by the end of a 25 video run I'll be a lot happier to throw something together and put it out there without feeling the need to endlessly reshoot and edit)"
+   "source": "Bluesky Nathan Lambert",
+   "title": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers. It feels inevitable",
+   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3zyfxafnl2m",
+   "ts": 1796600251,
+   "desc": "I'm VERY surprised Anthropic in particular hasn't started to have many leaks. They have a fairly open culture and have hired a lot of people who are definitely not true believers. It feels inevitable that Anthropic has a few years of turmoil downstream of leaks, tightens internal comms, and grows up"
   },
   {
    "source": "Bluesky Nathan Lambert",
@@ -3677,11 +3642,53 @@
    "desc": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer."
   },
   {
-   "source": "Bluesky Nathan Lambert",
-   "title": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that’ll obliterate some areas people thought were safe to ai being weird and jagged",
-   "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3eurgzd4y2r",
-   "ts": 1795874788,
-   "desc": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that’ll obliterate some areas people thought were safe to ai being weird and jagged in a specific way. I don’t think this’ll solve all generalization, though."
+   "source": "Bluesky Ethan Mollick",
+   "title": "The scientific method is not science. It tells us remarkably little about how to organize science, which problems to pursue, what to reward, or what we should ultimately want science to accomplish. Th",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42fggl4rl2d",
+   "ts": 1796614226,
+   "desc": "The scientific method is not science. It tells us remarkably little about how to organize science, which problems to pursue, what to reward, or what we should ultimately want science to accomplish. Those are choices that matter a lot, and AI alters everything about the constraints that led to them"
+  },
+  {
+   "source": "Bluesky Ethan Mollick",
+   "title": "And this is not the first time we had to rebuild science. From the 17th century scientific societies to the deliberate creation of Big Science after WWII, we have repeatedly reinvented how science is",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42ehjnbrt2d",
+   "ts": 1796613189,
+   "desc": "And this is not the first time we had to rebuild science. From the 17th century scientific societies to the deliberate creation of Big Science after WWII, we have repeatedly reinvented how science is organized, conducted & rewarded. We don't have to believe that our current process is the final form"
+  },
+  {
+   "source": "Bluesky Ethan Mollick",
+   "title": "This is not a theoretical crisis. Mathematics is already confronting these questions (and other fields will soon). AI is getting good at a core aspect of math (solving open problems), so what does tha",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42eb237v32d",
+   "ts": 1796612972,
+   "desc": "This is not a theoretical crisis. Mathematics is already confronting these questions (and other fields will soon). AI is getting good at a core aspect of math (solving open problems), so what does that mean for the social & intellectual enterprise of math? What needs to change in the doing of math?"
+  },
+  {
+   "source": "Bluesky Ethan Mollick",
+   "title": "I suspect that the philosophy & sociology of science may become intensely practical disciplines very soon. The issues that Kuhn, Popper, Merton & Polanyi debated about when they studied how science is",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42dqkz5zd2d",
+   "ts": 1796612419,
+   "desc": "I suspect that the philosophy & sociology of science may become intensely practical disciplines very soon. The issues that Kuhn, Popper, Merton & Polanyi debated about when they studied how science is actually done may be design decisions we will have to make for what science should become next."
+  },
+  {
+   "source": "Bluesky Ethan Mollick",
+   "title": "Not just how we do research, but what is the goal of scientific progress. We need to think about how we select problems, how we spread work, how we reward achievement & what the relationship is betwee",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42dqkz5zc2d",
+   "ts": 1796612419,
+   "desc": "Not just how we do research, but what is the goal of scientific progress. We need to think about how we select problems, how we spread work, how we reward achievement & what the relationship is between the accumulation of scientific knowledge and the growth of human understanding (& if it matters)."
+  },
+  {
+   "source": "Bluesky Ethan Mollick",
+   "title": "We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.  What wou",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d",
+   "ts": 1796612419,
+   "desc": "We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.\n\nWhat would we build if we were starting from scratch in a world with both human & artificial intelligence?"
+  },
+  {
+   "source": "Bluesky Ethan Mollick",
+   "title": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.  The idea of having little graphical simulations or visualizations to il",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l",
+   "ts": 1796592396,
+   "desc": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.\n\nThe idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do."
   },
   {
    "source": "Bluesky Ethan Mollick",
@@ -3705,74 +3712,32 @@
    "desc": "As the comments say, it is worth noting that what the AIs are doing is not the way humans do math, and we don't know whether upping the unit of discovery in math (proofs) results in better or worse outcomes in the long run for mathematics, or even how to best add AI to what used to be human science."
   },
   {
-   "source": "Bluesky Ethan Mollick",
-   "title": "And to be clear, I greatly respect your work Dr. Dietterich, and appreciate your perspectives in this discussion.",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3yas7hwwc2l",
-   "ts": 1796540533,
-   "desc": "And to be clear, I greatly respect your work Dr. Dietterich, and appreciate your perspectives in this discussion."
-  },
-  {
-   "source": "Bluesky Ethan Mollick",
-   "title": "I think you can use some well-established methodologies in science studies to suggest that the standard unit of discovery output (the proof) has been vastly sped up, which is what this report does.  B",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3yan4t4ac2l",
-   "ts": 1796540363,
-   "desc": "I think you can use some well-established methodologies in science studies to suggest that the standard unit of discovery output (the proof) has been vastly sped up, which is what this report does.\n\nBut what this means for the field of math as it has been a human endeavor - agreed, we do not know."
-  },
-  {
-   "source": "Bluesky Ethan Mollick",
-   "title": "Yes, this is going to be one of the biggest challenges of AI and science soon: absorbing discovery is different than making discoveries. And we really have very little concept of a type of science tha",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3yadwrnp22l",
-   "ts": 1796540054,
-   "desc": "Yes, this is going to be one of the biggest challenges of AI and science soon: absorbing discovery is different than making discoveries. And we really have very little concept of a type of science that operates this way. Reconstructing Mertonian science for the age of AI will be a challenge."
-  },
-  {
-   "source": "Bluesky Ethan Mollick",
-   "title": "We are about to learn a lot about the nature of science. If only Kuhn and Merton were alive to see it!",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3y7j5ilcc2l",
-   "ts": 1796539155,
-   "desc": "We are about to learn a lot about the nature of science. If only Kuhn and Merton were alive to see it!"
-  },
-  {
-   "source": "Bluesky Ethan Mollick",
-   "title": "Non-technical summary of that paper: www.nber.org/digest/nov17...",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3y7aax3d22l",
-   "ts": 1796538857,
-   "desc": "Non-technical summary of that paper: www.nber.org/digest/nov17..."
-  },
-  {
-   "source": "Bluesky Ethan Mollick",
-   "title": "Fascinatingly, the methodology of this research report has similarities to those used in the important \"Are Ideas Getting Harder to Find?\" paper that was discussed a lot a few years ago for documentin",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3y75ktses2l",
-   "ts": 1796538767,
-   "desc": "Fascinatingly, the methodology of this research report has similarities to those used in the important \"Are Ideas Getting Harder to Find?\" paper that was discussed a lot a few years ago for documenting the slowdown in scientific research. www.aeaweb.org/articles?id=..."
-  },
-  {
-   "source": "Bluesky Ethan Mollick",
-   "title": "In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.  This estimate suggests the past six months in math have been the equivalent of 2",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3y3qhd6x22k",
-   "ts": 1796535106,
-   "desc": "In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.\n\nThis estimate suggests the past six months in math have been the equivalent of 25 years of human progress, or $1-$3B of mathematicians’ time. defensesindepth.bio/quantifying-..."
-  },
-  {
    "source": "HN",
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-   "url": "https://andonlabs.com/evals/mmm-bench",
-   "ts": 1796432570,
-   "desc": "279 points"
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "ts": 1796588953,
+   "desc": "300 points"
   },
   {
    "source": "HN",
    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
    "ts": 1796505656,
-   "desc": "197 points"
+   "desc": "203 points"
   },
   {
    "source": "HN",
    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
    "ts": 1796480629,
-   "desc": "150 points"
+   "desc": "152 points"
+  },
+  {
+   "source": "HN",
+   "title": "StudyBolt – Every AI study tool combined into one platform",
+   "url": "https://studybolt.ai/",
+   "ts": 1796590771,
+   "desc": "102 points"
   },
   {
    "source": "HN",
@@ -3793,14 +3758,14 @@
    "title": "Time to Replace the Managers with AI?",
    "url": "https://openexecutive.ai",
    "ts": 1796529508,
-   "desc": "47 points"
+   "desc": "50 points"
   },
   {
    "source": "HN",
-   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-   "url": "https://offlaneai.com/",
-   "ts": 1796417892,
-   "desc": "39 points"
+   "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+   "url": "https://opsh.dev/",
+   "ts": 1796577626,
+   "desc": "30 points"
   },
   {
    "source": "HN",
@@ -3814,7 +3779,7 @@
    "title": "Ask HN: Are PRs still the right way to review AI written code?",
    "url": "https://news.ycombinator.com/item?id=50780860",
    "ts": 1796530094,
-   "desc": "23 points"
+   "desc": "29 points"
   },
   {
    "source": "HN",
@@ -3825,13 +3790,6 @@
   },
   {
    "source": "HN",
-   "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-   "url": "https://opsh.dev/",
-   "ts": 1796577626,
-   "desc": "21 points"
-  },
-  {
-   "source": "HN",
    "title": "AI is to academic research what the tractor was to farming",
    "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
    "ts": 1796497897,
@@ -3839,17 +3797,17 @@
   },
   {
    "source": "HN",
-   "title": "Collection of AI-checked math and CS formalizations in Lean 4",
-   "url": "https://github.com/google-deepmind/formal-papers",
-   "ts": 1796495908,
+   "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+   "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+   "ts": 1796523960,
    "desc": "17 points"
   },
   {
    "source": "HN",
-   "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
-   "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
-   "ts": 1796523960,
-   "desc": "16 points"
+   "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "ts": 1796495908,
+   "desc": "17 points"
   },
   {
    "source": "HN",
@@ -3867,9 +3825,23 @@
   },
   {
    "source": "HN",
-   "title": "Port your codebase to Rust with AI coding agents",
-   "url": "https://github.com/erkamyaman/rust-anything",
-   "ts": 1796423407,
+   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+   "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+   "ts": 1796611077,
+   "desc": "14 points"
+  },
+  {
+   "source": "HN",
+   "title": "Eric S. Raymond: Jensen Huang takedown was about open-source AI",
+   "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+   "ts": 1796620821,
+   "desc": "13 points"
+  },
+  {
+   "source": "HN",
+   "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
+   "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
+   "ts": 1796567442,
    "desc": "13 points"
   },
   {
@@ -3881,27 +3853,6 @@
   },
   {
    "source": "HN",
-   "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-   "ts": 1796443365,
-   "desc": "12 points"
-  },
-  {
-   "source": "HN",
-   "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
-   "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-   "ts": 1796419962,
-   "desc": "12 points"
-  },
-  {
-   "source": "HN",
-   "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
-   "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
-   "ts": 1796567442,
-   "desc": "12 points"
-  },
-  {
-   "source": "HN",
    "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
    "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
    "ts": 1796528370,
@@ -3909,30 +3860,9 @@
   },
   {
    "source": "HN",
-   "title": "OpenAI growth stalls, reigniting fears about the AI boom",
-   "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
-   "ts": 1796444533,
-   "desc": "11 points"
-  },
-  {
-   "source": "HN",
-   "title": "AI leaders clash over surrendering human free will",
-   "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
-   "ts": 1796439767,
-   "desc": "9 points"
-  },
-  {
-   "source": "HN",
    "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
    "url": "https://github.com/nichochar/ari",
    "ts": 1796509573,
-   "desc": "9 points"
-  },
-  {
-   "source": "HN",
-   "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
-   "url": "https://uikits.tech",
-   "ts": 1796449189,
    "desc": "9 points"
   },
   {
@@ -3951,6 +3881,13 @@
   },
   {
    "source": "HN",
+   "title": "The NSA's scramble to slow down AI",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+   "ts": 1796578681,
+   "desc": "8 points"
+  },
+  {
+   "source": "HN",
    "title": "Centralized AI Games, Centralized AI Prizes",
    "url": "https://www.pond.is/p/centralized-ai-games-centralized",
    "ts": 1796520679,
@@ -3958,10 +3895,31 @@
   },
   {
    "source": "HN",
-   "title": "The human centipede that is AI Twitter",
-   "url": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter",
-   "ts": 1796439687,
+   "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+   "url": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/",
+   "ts": 1796589884,
    "desc": "8 points"
+  },
+  {
+   "source": "HN",
+   "title": "Could Your Smartphone Assess Heart Failure Risk? New AI Studies Body Shape",
+   "url": "https://www.ibtimes.co.uk/ai-smartphone-body-shape-heart-failure-risk-1836991",
+   "ts": 1796589169,
+   "desc": "8 points"
+  },
+  {
+   "source": "HN",
+   "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
+   "url": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
+   "ts": 1796460867,
+   "desc": "8 points"
+  },
+  {
+   "source": "HN",
+   "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
+   "url": "https://news.ycombinator.com/item?id=50779744",
+   "ts": 1796518660,
+   "desc": "7 points"
   }
  ]
 }
