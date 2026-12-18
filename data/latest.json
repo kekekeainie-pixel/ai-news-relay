@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T05:47:10.218332+00:00",
- "count": 533,
+ "generated_at": "2026-12-18T13:13:28.075180+00:00",
+ "count": 536,
  "stats": [
   {
    "source": "X (自建客户端)",
-   "count": 463,
+   "count": 466,
    "note": "49 账号"
   },
   {
@@ -105,6 +105,13 @@
    "url": "https://x.com/AnthropicAI/status/2132933588140392879",
    "ts": 1797365970,
    "desc": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.\n\nTogether, we’re sharing how the operation used each of our services: https://t.co/VLQNJHkA7Q"
+  },
+  {
+   "source": "X @GoogleDeepMind",
+   "title": "RT @Googleorg: From disease-resistant bananas to longer-lasting mRNA therapies, bold ideas need lab testing to become breakthroughs.  Along…",
+   "url": "https://x.com/GoogleDeepMind/status/2133856759936958504",
+   "ts": 1797586071,
+   "desc": "RT @Googleorg: From disease-resistant bananas to longer-lasting mRNA therapies, bold ideas need lab testing to become breakthroughs.\n\nAlong…"
   },
   {
    "source": "X @GoogleDeepMind",
@@ -388,6 +395,20 @@
   },
   {
    "source": "X @MistralAI",
+   "title": "RT @nvidia: Intelligence is for everyone to build on.  Trained on NVIDIA Nemotron 4 base models, @MistralAI's two new NemoChonk models are…",
+   "url": "https://x.com/MistralAI/status/2133890562562384349",
+   "ts": 1797594130,
+   "desc": "RT @nvidia: Intelligence is for everyone to build on.\n\nTrained on NVIDIA Nemotron 4 base models, @MistralAI's two new NemoChonk models are…"
+  },
+  {
+   "source": "X @MistralAI",
+   "title": "RT @ModelsOnOR: 1/ Mistral 5 Flash and Nano from @mistralai are live on OpenRouter at 50% off. Both have a 1M-token context window.  We tes…",
+   "url": "https://x.com/MistralAI/status/2133890059988300193",
+   "ts": 1797594010,
+   "desc": "RT @ModelsOnOR: 1/ Mistral 5 Flash and Nano from @mistralai are live on OpenRouter at 50% off. Both have a 1M-token context window.\n\nWe tes…"
+  },
+  {
+   "source": "X @MistralAI",
    "title": "magnet:?xt=urn:btih:2300356313d680587c85537f8f58f04e8ef73f67&dn=NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL&tr=udp%3A%2F%https://t.co/ACaLKg6tHd%3A1337%2Fannounce  magnet:?xt=urn:btih:6153747d7ba8e83649c1081cbfb348b89845b6cf&dn=NemoChonk.2026.Flash.422B",
    "url": "https://x.com/MistralAI/status/2133584867233268201",
    "ts": 1797521247,
@@ -464,11 +485,11 @@
    "desc": "RT @GuillaumeLample: Meet Crashtral, our first physics foundation model. Hours of crash simulation, down to seconds.\n\nAnd scaling works for…"
   },
   {
-   "source": "X @MistralAI",
-   "title": "RT @aaronabentheuer: Launch day 🚀 Mistral Crash Dynamics, a physics foundation model. Congrats to @jo_brandstetter and team. We took the op…",
-   "url": "https://x.com/MistralAI/status/2128543609511141568",
-   "ts": 1796319317,
-   "desc": "RT @aaronabentheuer: Launch day 🚀 Mistral Crash Dynamics, a physics foundation model. Congrats to @jo_brandstetter and team. We took the op…"
+   "source": "X @huggingface",
+   "title": "RT @openclaw: OpenClaw now supports Llama App from @huggingface! 🦞  Find the right open models for your Mac, download them in @Llama_app an…",
+   "url": "https://x.com/huggingface/status/2133850688589312034",
+   "ts": 1797584623,
+   "desc": "RT @openclaw: OpenClaw now supports Llama App from @huggingface! 🦞\n\nFind the right open models for your Mac, download them in @Llama_app an…"
   },
   {
    "source": "X @huggingface",
@@ -602,13 +623,6 @@
    "url": "https://x.com/huggingface/status/2132875009291149398",
    "ts": 1797352003,
    "desc": "RT @NielsRogge: Fish Audio casually dropped a model on @huggingface which beats OpenAI’s realtime models on @ArtificialAnlys \n\n\"Realtime1-M…"
-  },
-  {
-   "source": "X @huggingface",
-   "title": "RT @LoubnaBenAllal1: The Smol Training Playbook is now a real book!  464 pages, covering what it takes to train an LLM end-to-end: architec…",
-   "url": "https://x.com/huggingface/status/2132874920786849961",
-   "ts": 1797351982,
-   "desc": "RT @LoubnaBenAllal1: The Smol Training Playbook is now a real book!\n\n464 pages, covering what it takes to train an LLM end-to-end: architec…"
   },
   {
    "source": "X @NousResearch",
@@ -962,10 +976,17 @@
   },
   {
    "source": "X @MiniMax_AI",
+   "title": "Agent efficiency goes beyond token consumption.  Our latest paper, MiniMax Code: Harness Engineering for Agent Efficiency, explores tokens, human attention, and reusable capabilities.  Ask our engineers anything on Reddit’s r/AI_Agents this Monday, D",
+   "url": "https://x.com/MiniMax_AI/status/2133874490857918805",
+   "ts": 1797590298,
+   "desc": "Agent efficiency goes beyond token consumption.\n\nOur latest paper, MiniMax Code: Harness Engineering for Agent Efficiency, explores tokens, human attention, and reusable capabilities.\n\nAsk our engineers anything on Reddit’s r/AI_Agents this Monday, Dec 21, 5–7 PM PST 👇"
+  },
+  {
+   "source": "X @MiniMax_AI",
    "title": "MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners.  Same models. More control over where you run them.  Pay-as-you-go pricing per 1M tokens  M4 $1.20 input · $4.65 output · $0.075 cache read  M4 Highspeed (~2–3",
-   "url": "https://x.com/MiniMax_AI/status/2133478980510777617",
-   "ts": 1797496001,
-   "desc": "MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners.\n\nSame models. More control over where you run them.\n\nPay-as-you-go pricing per 1M tokens\n\nM4\n$1.20 input · $4.65 output · $0.075 cache read\n\nM4 Highspeed (~2–3× faster output generation)\n$2.40 input · $9.30 output · $0.15 cache read\n\n→ https://t.co/nnlDsLi7MJ"
+   "url": "https://x.com/MiniMax_AI/status/2133824289829015707",
+   "ts": 1797578329,
+   "desc": "MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners.\n\nSame models. More control over where you run them.\n\nPay-as-you-go pricing per 1M tokens\n\nM4\n$1.20 input · $4.65 output · $0.075 cache read\n\nM4 Highspeed (~2–3× faster output generation)\n$2.40 input · $9.30 output · $0.15 cache read\n\nGet started → https://t.co/zPI3CwkO6t"
   },
   {
    "source": "X @MiniMax_AI",
@@ -1029,13 +1050,6 @@
    "url": "https://x.com/MiniMax_AI/status/2129443523787399463",
    "ts": 1796533873,
    "desc": "RT @RyanLeeMiniMax: 📊 Introducing Finance Last Exam v1.0. \nhttps://t.co/v2V1mkRYIc\n\nAcross 8 frontier models, the average short-brief score…"
-  },
-  {
-   "source": "X @MiniMax_AI",
-   "title": "RT @RyanLeeMiniMax: What we changed in RL https://t.co/bTw6Xl4SLB",
-   "url": "https://x.com/MiniMax_AI/status/2129376855816056867",
-   "ts": 1796517978,
-   "desc": "RT @RyanLeeMiniMax: What we changed in RL https://t.co/bTw6Xl4SLB"
   },
   {
    "source": "X @Zai_org",
@@ -1564,17 +1578,38 @@
   },
   {
    "source": "X @commandcodeai",
-   "title": "DeepSeek V4.1 Flash Fast is already live. Try it!",
-   "url": "https://x.com/CommandCodeAI/status/2133790620875657394",
-   "ts": 1797570302,
-   "desc": "DeepSeek V4.1 Flash Fast is already live. Try it!"
+   "title": "Mistral 5 Nano and Flash are live in Command Code.  Exclusive 50% off for MOAT members till Dec 31.  Try and enjoy!",
+   "url": "https://x.com/CommandCodeAI/status/2133870134871695450",
+   "ts": 1797589260,
+   "desc": "Mistral 5 Nano and Flash are live in Command Code.\n\nExclusive 50% off for MOAT members till Dec 31.\n\nTry and enjoy!"
   },
   {
    "source": "X @commandcodeai",
    "title": "RT @CommandCodeAI: /𝚋𝚝𝚠 and 𝚜𝚞𝚋-𝚊𝚐𝚎𝚗𝚝𝚜 live in Command Code desktop app.  Available v0.2.7 and above",
-   "url": "https://x.com/CommandCodeAI/status/2133724695019319308",
-   "ts": 1797554584,
+   "url": "https://x.com/CommandCodeAI/status/2133839556344726008",
+   "ts": 1797581969,
    "desc": "RT @CommandCodeAI: /𝚋𝚝𝚠 and 𝚜𝚞𝚋-𝚊𝚐𝚎𝚗𝚝𝚜 live in Command Code desktop app.\n\nAvailable v0.2.7 and above"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: Some AI agents using Command Code don't send session IDs. That slows inference and blocks cache optimization.  Starting…",
+   "url": "https://x.com/CommandCodeAI/status/2133839528024825971",
+   "ts": 1797581962,
+   "desc": "RT @CommandCodeAI: Some AI agents using Command Code don't send session IDs. That slows inference and blocks cache optimization.\n\nStarting…"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "RT @CommandCodeAI: DeepSeek V4.1 Flash Fast is already live. Try it!",
+   "url": "https://x.com/CommandCodeAI/status/2133839505627267430",
+   "ts": 1797581957,
+   "desc": "RT @CommandCodeAI: DeepSeek V4.1 Flash Fast is already live. Try it!"
+  },
+  {
+   "source": "X @commandcodeai",
+   "title": "DeepSeek V4.1 Flash Fast is already live. Try it!",
+   "url": "https://x.com/CommandCodeAI/status/2133790620875657394",
+   "ts": 1797570302,
+   "desc": "DeepSeek V4.1 Flash Fast is already live. Try it!"
   },
   {
    "source": "X @commandcodeai",
@@ -1640,25 +1675,39 @@
    "desc": "RT @CommandCodeAI: DeepSeek-V4.1-Flash-1214 🗿"
   },
   {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: SubQ Savant 1.4, the 4M context model, will be free for another few days in Command Code.  Available on all plans &amp; MOAT…",
-   "url": "https://x.com/CommandCodeAI/status/2132860894317285531",
-   "ts": 1797348638,
-   "desc": "RT @CommandCodeAI: SubQ Savant 1.4, the 4M context model, will be free for another few days in Command Code.\n\nAvailable on all plans &amp; MOAT…"
+   "source": "X @elonmusk",
+   "title": "RT @Rustavi: 🚨 “Hey Grok, take me to work.” 40-minute commute. Zero inputs. Arrived at the office. This is why Tesla wins. ⚡ #Tesla #FSD #G…",
+   "url": "https://x.com/elonmusk/status/2133817815333519731",
+   "ts": 1797576786,
+   "desc": "RT @Rustavi: 🚨 “Hey Grok, take me to work.”\n40-minute commute. Zero inputs.\nArrived at the office.\nThis is why Tesla wins. ⚡\n#Tesla #FSD #G…"
   },
   {
-   "source": "X @commandcodeai",
-   "title": "SubQ Savant 1.4, the 4M context model, will be free for another few days in Command Code.  Available on all plans &amp; MOAT api.",
-   "url": "https://x.com/CommandCodeAI/status/2132754533931470962",
-   "ts": 1797323280,
-   "desc": "SubQ Savant 1.4, the 4M context model, will be free for another few days in Command Code.\n\nAvailable on all plans &amp; MOAT api."
+   "source": "X @elonmusk",
+   "title": "RT @aelluswamy: Prompt: “Let it snow”",
+   "url": "https://x.com/elonmusk/status/2133807898425700759",
+   "ts": 1797574421,
+   "desc": "RT @aelluswamy: Prompt: “Let it snow”"
   },
   {
-   "source": "X @commandcodeai",
-   "title": "RT @CommandCodeAI: DeepSeek V4.1 Flash 1214 live in Command Code.  GOAT: $10/mo = $100 usage (10x) MOAT API: unlimited, 60% off wholesale…",
-   "url": "https://x.com/CommandCodeAI/status/2132726525757956284",
-   "ts": 1797316602,
-   "desc": "RT @CommandCodeAI: DeepSeek V4.1 Flash 1214 live in Command Code.\n\nGOAT: $10/mo = $100 usage (10x)\nMOAT API: unlimited, 60% off wholesale…"
+   "source": "X @elonmusk",
+   "title": "Cybercab is something special",
+   "url": "https://x.com/elonmusk/status/2133805106453770650",
+   "ts": 1797573756,
+   "desc": "Cybercab is something special"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "Winter wonderland mode in the Christmas release https://t.co/poraeeq4h6",
+   "url": "https://x.com/elonmusk/status/2133804453341868472",
+   "ts": 1797573600,
+   "desc": "Winter wonderland mode in the Christmas release https://t.co/poraeeq4h6"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "RT @JohnCleese: This tells us all we need to know about the shameful bias at the BBC  How care they select the news to promote their woke n…",
+   "url": "https://x.com/elonmusk/status/2133804051833729190",
+   "ts": 1797573504,
+   "desc": "RT @JohnCleese: This tells us all we need to know about the shameful bias at the BBC\n\nHow care they select the news to promote their woke n…"
   },
   {
    "source": "X @elonmusk",
@@ -1757,34 +1806,6 @@
    "url": "https://x.com/elonmusk/status/2133748127840776383",
    "ts": 1797560171,
    "desc": "RT @ZiaYusufUK: Today, the rape gang inquiry had to hear from a victim’s mother, because the victim was no longer with us to receive the ju…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @EmilyForlini: It’s been nearly 5 months since OpenAI’s models hacked Hugging Face, and we’re still learning more  about what happened.…",
-   "url": "https://x.com/elonmusk/status/2133744741837611283",
-   "ts": 1797559364,
-   "desc": "RT @EmilyForlini: It’s been nearly 5 months since OpenAI’s models hacked Hugging Face, and we’re still learning more  about what happened.…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "Starship Super Heavy on the new launchpad at the Cape in Florida",
-   "url": "https://x.com/elonmusk/status/2133743674165182500",
-   "ts": 1797559109,
-   "desc": "Starship Super Heavy on the new launchpad at the Cape in Florida"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @cb_doge: BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”   “As you a…",
-   "url": "https://x.com/elonmusk/status/2133721397407211897",
-   "ts": 1797553798,
-   "desc": "RT @cb_doge: BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you a…"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @TRobinsonNewEra: Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs ol…",
-   "url": "https://x.com/elonmusk/status/2133721359217729977",
-   "ts": 1797553789,
-   "desc": "RT @TRobinsonNewEra: Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs ol…"
   },
   {
    "source": "X @sama",
@@ -2495,6 +2516,13 @@
   },
   {
    "source": "X @ylecun",
+   "title": "RT @open_intel_fdn: 𝗧𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝗮𝗿𝗲 𝘀𝗽𝗲𝗮𝗸𝗶𝗻𝗴. 𝗪𝗮𝘀𝗵𝗶𝗻𝗴𝘁𝗼𝗻 𝗻𝗲𝗲𝗱𝘀 𝘁𝗼 𝗹𝗶𝘀𝘁𝗲𝗻.  Protect open models. Protect free speech. Protect our freedom to…",
+   "url": "https://x.com/ylecun/status/2133850110945636432",
+   "ts": 1797584486,
+   "desc": "RT @open_intel_fdn: 𝗧𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝗮𝗿𝗲 𝘀𝗽𝗲𝗮𝗸𝗶𝗻𝗴. 𝗪𝗮𝘀𝗵𝗶𝗻𝗴𝘁𝗼𝗻 𝗻𝗲𝗲𝗱𝘀 𝘁𝗼 𝗹𝗶𝘀𝘁𝗲𝗻.\n\nProtect open models. Protect free speech. Protect our freedom to…"
+  },
+  {
+   "source": "X @ylecun",
    "title": "RT @TheTuringPost: Over 350 JEPA papers dropped in 2026 – it'a 5x more than all previous years combined since 2022.  Driven heavily by @yle…",
    "url": "https://x.com/ylecun/status/2133735800865009713",
    "ts": 1797557232,
@@ -2618,13 +2646,6 @@
    "url": "https://x.com/ylecun/status/2133263820462395758",
    "ts": 1797444703,
    "desc": "RT @perplexity_ai: We're releasing Hydra 1 Flash, an open-weight research model trained with asynchronous multi-agent reinforcement learnin…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @open_intel_fdn: CALL TO ACTION:   My friends, 𝘀𝗶𝗴𝗻 our letter to protect open models and freedom of speech:   Join Andrew Ng (@AndrewYN…",
-   "url": "https://x.com/ylecun/status/2133260779877027848",
-   "ts": 1797443978,
-   "desc": "RT @open_intel_fdn: CALL TO ACTION: \n\nMy friends, 𝘀𝗶𝗴𝗻 our letter to protect open models and freedom of speech: \n\nJoin Andrew Ng (@AndrewYN…"
   },
   {
    "source": "X @AndrewYNg",
@@ -3552,24 +3573,17 @@
   },
   {
    "source": "HN",
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "ts": 1797436499,
-   "desc": "620 points"
-  },
-  {
-   "source": "HN",
    "title": "AI undermines decades of research on effective problem solving",
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "ts": 1797438197,
-   "desc": "619 points"
+   "desc": "621 points"
   },
   {
    "source": "HN",
-   "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "ts": 1797418952,
-   "desc": "576 points"
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "ts": 1797436499,
+   "desc": "621 points"
   },
   {
    "source": "HN",
@@ -3583,14 +3597,14 @@
    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
    "url": "https://wisdomtable.ai/",
    "ts": 1797462145,
-   "desc": "485 points"
+   "desc": "493 points"
   },
   {
    "source": "HN",
    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
    "ts": 1797438290,
-   "desc": "219 points"
+   "desc": "220 points"
   },
   {
    "source": "HN",
@@ -3601,24 +3615,31 @@
   },
   {
    "source": "HN",
-   "title": "AI companies said the quiet part out loud",
-   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "ts": 1797543187,
-   "desc": "131 points"
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "ts": 1797583447,
+   "desc": "167 points"
   },
   {
    "source": "HN",
    "title": "If AI takes all the jobs, what will people do all day?",
    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "ts": 1797514846,
-   "desc": "120 points"
+   "desc": "147 points"
+  },
+  {
+   "source": "HN",
+   "title": "AI companies said the quiet part out loud",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "ts": 1797543187,
+   "desc": "137 points"
   },
   {
    "source": "HN",
    "title": "You have to be disagreeable to use AI well",
    "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
    "ts": 1797452937,
-   "desc": "55 points"
+   "desc": "56 points"
   },
   {
    "source": "HN",
@@ -3650,10 +3671,10 @@
   },
   {
    "source": "HN",
-   "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-   "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-   "ts": 1797422898,
-   "desc": "18 points"
+   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+   "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+   "ts": 1797587447,
+   "desc": "22 points"
   },
   {
    "source": "HN",
@@ -3664,10 +3685,45 @@
   },
   {
    "source": "HN",
+   "title": "Eric Raymond on Using AI in Open Source Projects",
+   "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+   "ts": 1797571147,
+   "desc": "15 points"
+  },
+  {
+   "source": "HN",
+   "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+   "url": "https://valuationvertigo.com",
+   "ts": 1797590015,
+   "desc": "12 points"
+  },
+  {
+   "source": "HN",
    "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
    "url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
    "ts": 1797487178,
    "desc": "11 points"
+  },
+  {
+   "source": "HN",
+   "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+   "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+   "ts": 1797551492,
+   "desc": "11 points"
+  },
+  {
+   "source": "HN",
+   "title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
+   "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+   "ts": 1797548386,
+   "desc": "9 points"
+  },
+  {
+   "source": "HN",
+   "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
+   "url": "https://p10node.org/manifesto/",
+   "ts": 1797583016,
+   "desc": "9 points"
   },
   {
    "source": "HN",
@@ -3692,23 +3748,9 @@
   },
   {
    "source": "HN",
-   "title": "FreeBSD recieves $450k to boost AI-assisted Vulnerability Discovery",
-   "url": "https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/",
-   "ts": 1797404655,
-   "desc": "9 points"
-  },
-  {
-   "source": "HN",
    "title": "\"Using AI is mandatory. Refusing has consequences.\"",
    "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
    "ts": 1797550699,
-   "desc": "8 points"
-  },
-  {
-   "source": "HN",
-   "title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
-   "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
-   "ts": 1797548386,
    "desc": "8 points"
   },
   {
@@ -3727,10 +3769,10 @@
   },
   {
    "source": "HN",
-   "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
-   "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
-   "ts": 1797402155,
-   "desc": "8 points"
+   "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+   "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+   "ts": 1797576455,
+   "desc": "7 points"
   },
   {
    "source": "HN",
@@ -3738,27 +3780,6 @@
    "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
    "ts": 1797441496,
    "desc": "7 points"
-  },
-  {
-   "source": "HN",
-   "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
-   "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-   "ts": 1797551492,
-   "desc": "7 points"
-  },
-  {
-   "source": "HN",
-   "title": "America needs AI competition, not Anthropic's AI cartel",
-   "url": "https://nypost.com/2026/12/15/opinion/america-needs-ai-competition-not-anthropics-ai-cartel/",
-   "ts": 1797428240,
-   "desc": "6 points"
-  },
-  {
-   "source": "HN",
-   "title": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI?",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-   "ts": 1797530366,
-   "desc": "6 points"
   }
  ]
 }
