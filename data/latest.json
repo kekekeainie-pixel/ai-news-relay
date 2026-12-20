@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T05:30:57.316961+00:00",
+ "generated_at": "2026-12-20T12:46:18.405954+00:00",
  "count": 533,
  "stats": [
   {
    "source": "X (自建客户端)",
-   "count": 465,
+   "count": 466,
    "note": "49 账号"
   },
   {
@@ -1249,6 +1249,13 @@
   },
   {
    "source": "X @TencentHunyuan",
+   "title": "Hy4 holding its own on NL2Repo-Pro — solid results among Chinese models, especially the +12.1 jump on 2026 repos. Specs → full libraries is still hard.  Nice benchmark. 🤝",
+   "url": "https://x.com/TencentHunyuan/status/2134553548277047554",
+   "ts": 1797752198,
+   "desc": "Hy4 holding its own on NL2Repo-Pro — solid results among Chinese models, especially the +12.1 jump on 2026 repos. Specs → full libraries is still hard.\n Nice benchmark. 🤝"
+  },
+  {
+   "source": "X @TencentHunyuan",
    "title": "Some images we had generated to share. https://t.co/Bh5gceP6yi",
    "url": "https://x.com/TencentHunyuan/status/2133753002142085232",
    "ts": 1797561333,
@@ -1374,18 +1381,18 @@
    "desc": "We’ve released Hy3D 3.6 🚀\n\nNative 3D model for professional creation — cleaner high-poly geometry, finer details, and higher-quality PBR materials ready for production.\n\nExcels at characters, creatures, clothing & complex props, restoring concept art silhouettes and surfaces.\n\nAvailable on Tencent Cloud TokenHub API + integrated into Miora, LAP, WorkRally and Tencent Cloud ADP.\n\n🔗\n[Console]：https:"
   },
   {
-   "source": "X @TencentHunyuan",
-   "title": "Tencent Hy Translation now runs fully local on AMD Ryzen AI NPU.  The Tencent Hy Translation browser plugin supports local inference on AMD Ryzen AI 300 / 400 / Max series devices with XDNA 2 NPU, powered by FastFlowLM.  Enjoy webpage translation, se",
-   "url": "https://x.com/TencentHunyuan/status/2127316261755609486",
-   "ts": 1796026695,
-   "desc": "Tencent Hy Translation now runs fully local on AMD Ryzen AI NPU.\n\nThe Tencent Hy Translation browser plugin supports local inference on AMD Ryzen AI 300 / 400 / Max series devices with XDNA 2 NPU, powered by FastFlowLM.\n\nEnjoy webpage translation, selection translation, and text translation offline — using the Hy-MT2-1.8B (4-bit) model (Hy-MT3-1.8B also supported). No cloud required.\n\nInstall:\nChr"
-  },
-  {
    "source": "X @cursor_ai",
    "title": "Agents already write the majority of code for top teams, yet most engineers still review changes one by one.  This guide explains how to redesign your SDLC to scale with superintelligence, including the codebase patterns, verification paths, and mech",
    "url": "https://x.com/build/status/2132587857533690062",
    "ts": 1797283541,
    "desc": "Agents already write the majority of code for top teams, yet most engineers still review changes one by one.\n\nThis guide explains how to redesign your SDLC to scale with superintelligence, including the codebase patterns, verification paths, and mechanical checks needed to trust agents.\n\nhttps://t.co/0IGBT0HIqn"
+  },
+  {
+   "source": "X @opencode",
+   "title": "also available in OpenCode Go now",
+   "url": "https://x.com/opencode/status/2134566744224362592",
+   "ts": 1797755344,
+   "desc": "also available in OpenCode Go now"
   },
   {
    "source": "X @opencode",
@@ -1512,13 +1519,6 @@
    "url": "https://x.com/opencode/status/2130354508513657010",
    "ts": 1796751069,
    "desc": "Muse Ember 1.1 from Meta is now available in OpenCode.\n\nA lightweight model built for agentic coding tasks. Free until midnight December 15"
-  },
-  {
-   "source": "X @opencode",
-   "title": "RT @simonklee: added a tiny `/automations`  viewer to the tui https://t.co/IQlnitfmAe",
-   "url": "https://x.com/opencode/status/2130349911426400369",
-   "ts": 1796749973,
-   "desc": "RT @simonklee: added a tiny `/automations`  viewer to the tui https://t.co/IQlnitfmAe"
   },
   {
    "source": "X @commandcodeai",
@@ -1648,6 +1648,20 @@
   },
   {
    "source": "X @elonmusk",
+   "title": "Treat Grok @Bot like a smart person",
+   "url": "https://x.com/elonmusk/status/2134527014333821401",
+   "ts": 1797745872,
+   "desc": "Treat Grok @Bot like a smart person"
+  },
+  {
+   "source": "X @elonmusk",
+   "title": "Grok",
+   "url": "https://x.com/elonmusk/status/2134523494780051622",
+   "ts": 1797745033,
+   "desc": "Grok"
+  },
+  {
+   "source": "X @elonmusk",
    "title": "RT @dinkin_flickaa: Grok Bot phone calls has changed my life https://t.co/XCZucXMUNh",
    "url": "https://x.com/elonmusk/status/2134516665199002090",
    "ts": 1797743405,
@@ -1771,20 +1785,6 @@
    "url": "https://x.com/elonmusk/status/2134429057412694233",
    "ts": 1797722517,
    "desc": "Tesla’s contribution to Texas"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "Neuralink",
-   "url": "https://x.com/elonmusk/status/2134417915395055924",
-   "ts": 1797719861,
-   "desc": "Neuralink"
-  },
-  {
-   "source": "X @elonmusk",
-   "title": "RT @GuntherEagleman: BOOM! Elon Musk's reaction inside Mission Control when SpaceX caught Starship for the FIRST TIME EVER is EPIC!  Elon r…",
-   "url": "https://x.com/elonmusk/status/2134417802224423218",
-   "ts": 1797719834,
-   "desc": "RT @GuntherEagleman: BOOM! Elon Musk's reaction inside Mission Control when SpaceX caught Starship for the FIRST TIME EVER is EPIC!\n\nElon r…"
   },
   {
    "source": "X @sama",
@@ -2509,6 +2509,20 @@
   },
   {
    "source": "X @ylecun",
+   "title": "RT @alexandr_wang: 🚨 OPEN MODEL ALERT 🚨   1/ muse glimmer 1.5 is here as our next open model!  same 30b architecture as glimmer 1.0, but wi…",
+   "url": "https://x.com/ylecun/status/2134630304048390223",
+   "ts": 1797770498,
+   "desc": "RT @alexandr_wang: 🚨 OPEN MODEL ALERT 🚨 \n\n1/ muse glimmer 1.5 is here as our next open model!\n\nsame 30b architecture as glimmer 1.0, but wi…"
+  },
+  {
+   "source": "X @ylecun",
+   "title": "RT @rohanpaul_ai: Yann LeCun (@ylecun ): Recursive Self-Improvement won't happen in most real-world fields, only in verifiable domains.  \"T…",
+   "url": "https://x.com/ylecun/status/2134629366294368520",
+   "ts": 1797770275,
+   "desc": "RT @rohanpaul_ai: Yann LeCun (@ylecun ): Recursive Self-Improvement won't happen in most real-world fields, only in verifiable domains.\n\n\"T…"
+  },
+  {
+   "source": "X @ylecun",
    "title": "RT @WeiminWu1199089: JEPA for Genomics! 🧬  Introducing Genome-JEPA — bringing JEPA to DNA sequence design.  Our results show that adding JE…",
    "url": "https://x.com/ylecun/status/2134521059378389002",
    "ts": 1797744452,
@@ -2632,20 +2646,6 @@
    "url": "https://x.com/ylecun/status/2134290477008449905",
    "ts": 1797689477,
    "desc": "RT @sapinker: If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By AI safety…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @Dan_Jeffries1: If you're against knowledge and discoveries spreading you're against democracy.  It's incredibly fortunate that the peop…",
-   "url": "https://x.com/ylecun/status/2134281015984070783",
-   "ts": 1797687221,
-   "desc": "RT @Dan_Jeffries1: If you're against knowledge and discoveries spreading you're against democracy.\n\nIt's incredibly fortunate that the peop…"
-  },
-  {
-   "source": "X @ylecun",
-   "title": "RT @StefanoErmon: “Much of the danger comes from the risk of discoveries spreading.”  The spread of discoveries is the point of science. Ne…",
-   "url": "https://x.com/ylecun/status/2134280651981394178",
-   "ts": 1797687135,
-   "desc": "RT @StefanoErmon: “Much of the danger comes from the risk of discoveries spreading.”\n\nThe spread of discoveries is the point of science. Ne…"
   },
   {
    "source": "X @AndrewYNg",
@@ -3013,6 +3013,20 @@
   },
   {
    "source": "X @natolambert",
+   "title": "This is a good time to share that I'm working on a fundraising proposal for more people at @trillium_labs to work on open RSI. We want to study how to get the most out of current models for AI research, how to share workflows with other labs, and how",
+   "url": "https://x.com/natolambert/status/2134628578054524977",
+   "ts": 1797770087,
+   "desc": "This is a good time to share that I'm working on a fundraising proposal for more people at @trillium_labs to work on open RSI. We want to study how to get the most out of current models for AI research, how to share workflows with other labs, and how to understand progress. \n\nWe want to build these stacks ontop of open models whenever possible, to ensure continuity of the technology in the face of"
+  },
+  {
+   "source": "X @natolambert",
+   "title": "A few notes on this. It is very intriguing the focus on pretraining in all of this, and many people should update from it. This goes back to the validation loss curves shared by @merettm -- the labs see a rapid new era of pretraining progress.  The o",
+   "url": "https://x.com/natolambert/status/2134628133315760500",
+   "ts": 1797769981,
+   "desc": "A few notes on this. It is very intriguing the focus on pretraining in all of this, and many people should update from it. This goes back to the validation loss curves shared by @merettm -- the labs see a rapid new era of pretraining progress.\n\nThe open community is much better poised for pretraining. The experimentation cycle is more known, open software is better there, the data is largely the o"
+  },
+  {
+   "source": "X @natolambert",
    "title": "Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community, and my values. https://t.co/YmCK2gfpKs",
    "url": "https://x.com/natolambert/status/2134323421626404967",
    "ts": 1797697332,
@@ -3054,18 +3068,11 @@
    "desc": "Dear Mistral AI: These models look very impressive. Please get out of your own way and use MIT/Apache/OpenMDW licenses. \n\nThanks,\nLiterally everyone"
   },
   {
-   "source": "X @natolambert",
-   "title": "RT @afrazhaowang: I found Thinking Machine owning the fact that they are an open-weight AI company to be an interesting transition. I also…",
-   "url": "https://x.com/natolambert/status/2133538389869912511",
-   "ts": 1797510166,
-   "desc": "RT @afrazhaowang: I found Thinking Machine owning the fact that they are an open-weight AI company to be an interesting transition. I also…"
-  },
-  {
-   "source": "X @natolambert",
-   "title": "We're at the early stage of our compounding journey.  I'm very excited for 2027. I'm definitely hiring more skilled, mission-aligned people. The open models movement needs you!",
-   "url": "https://x.com/natolambert/status/2133277142238568726",
-   "ts": 1797447879,
-   "desc": "We're at the early stage of our compounding journey. \nI'm very excited for 2027.\nI'm definitely hiring more skilled, mission-aligned people. The open models movement needs you!"
+   "source": "X @thsottiaux",
+   "title": "RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:  https://t.co/pm80XGnt8h",
+   "url": "https://x.com/thsottiaux/status/2134567816129110357",
+   "ts": 1797755600,
+   "desc": "RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h"
   },
   {
    "source": "X @thsottiaux",
@@ -3496,6 +3503,13 @@
   },
   {
    "source": "Bluesky Ethan Mollick",
+   "title": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models.  Yes, got it, thank you.",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
+   "ts": 1797746961,
+   "desc": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models.\n\nYes, got it, thank you."
+  },
+  {
+   "source": "Bluesky Ethan Mollick",
    "title": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common “good AI” family stories will likely be",
    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
    "ts": 1797730274,
@@ -3558,46 +3572,32 @@
    "desc": "There seems to be (understandable) confusion in the comments. This is not about training LLMs on Google Books, but being be able to use the corpus for historical research. See, for example, this new discovery about Shakespeare found in old records today: www.thetimes.com/uk/history/a..."
   },
   {
-   "source": "Bluesky Ethan Mollick",
-   "title": "ai.google/static/docum...",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzj3cbzk2d",
-   "ts": 1797391704,
-   "desc": "ai.google/static/docum..."
-  },
-  {
    "source": "HN",
    "title": "Expanding our safeguards on AI research",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "ts": 1797644719,
-   "desc": "770 points"
-  },
-  {
-   "source": "HN",
-   "title": "Lies, damned lies, and AI benchmarks",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "ts": 1797583447,
-   "desc": "545 points"
+   "desc": "785 points"
   },
   {
    "source": "HN",
    "title": "Cancel Claude and Keep AI Research Open",
    "url": "https://dumpclaude.com/",
    "ts": 1797715761,
-   "desc": "246 points"
+   "desc": "264 points"
   },
   {
    "source": "HN",
    "title": "Ask HN: What is the point of LICENCE in the AI age?",
    "url": "https://news.ycombinator.com/item?id=50954030",
    "ts": 1797613172,
-   "desc": "195 points"
+   "desc": "197 points"
   },
   {
    "source": "HN",
    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
    "ts": 1797625837,
-   "desc": "159 points"
+   "desc": "160 points"
   },
   {
    "source": "HN",
@@ -3611,35 +3611,21 @@
    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
    "ts": 1797702093,
-   "desc": "78 points"
-  },
-  {
-   "source": "HN",
-   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-   "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-   "ts": 1797587447,
-   "desc": "75 points"
+   "desc": "83 points"
   },
   {
    "source": "HN",
    "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
    "ts": 1797710692,
-   "desc": "63 points"
+   "desc": "68 points"
   },
   {
    "source": "HN",
    "title": "AIs Shouldn't Be Landlords",
    "url": "https://sydneywingender.com/posts/ais-shouldn-t-be-landlords/",
    "ts": 1797630124,
-   "desc": "51 points"
-  },
-  {
-   "source": "HN",
-   "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-   "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-   "ts": 1797591122,
-   "desc": "49 points"
+   "desc": "52 points"
   },
   {
    "source": "HN",
@@ -3650,6 +3636,13 @@
   },
   {
    "source": "HN",
+   "title": "US retail investors' exposure to AI stocks grows to more than a third",
+   "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+   "ts": 1797705468,
+   "desc": "23 points"
+  },
+  {
+   "source": "HN",
    "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
    "ts": 1797701988,
@@ -3657,30 +3650,30 @@
   },
   {
    "source": "HN",
-   "title": "US retail investors' exposure to AI stocks grows to more than a third",
-   "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
-   "ts": 1797705468,
-   "desc": "22 points"
-  },
-  {
-   "source": "HN",
-   "title": "Youtubers using AI to generate videos",
-   "url": "https://news.ycombinator.com/item?id=50958206",
-   "ts": 1797632606,
-   "desc": "21 points"
+   "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+   "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+   "ts": 1797717508,
+   "desc": "23 points"
   },
   {
    "source": "HN",
    "title": "Notes from Atop the AI Summit",
    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
    "ts": 1797690211,
-   "desc": "21 points"
+   "desc": "23 points"
   },
   {
    "source": "HN",
-   "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
-   "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
-   "ts": 1797617415,
+   "title": "Youtubers using AI to generate videos",
+   "url": "https://news.ycombinator.com/item?id=50958206",
+   "ts": 1797632606,
+   "desc": "22 points"
+  },
+  {
+   "source": "HN",
+   "title": "Improve HN: Hide all AI-related posts (including this one)",
+   "url": "https://news.ycombinator.com/item?id=50970720",
+   "ts": 1797718032,
    "desc": "20 points"
   },
   {
@@ -3688,21 +3681,14 @@
    "title": "HSBC blocks customers from linking AI tools to accounts",
    "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
    "ts": 1797701955,
-   "desc": "18 points"
+   "desc": "20 points"
   },
   {
    "source": "HN",
-   "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
-   "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
-   "ts": 1797717508,
-   "desc": "18 points"
-  },
-  {
-   "source": "HN",
-   "title": "Improve HN: Hide all AI-related posts (including this one)",
-   "url": "https://news.ycombinator.com/item?id=50970720",
-   "ts": 1797718032,
-   "desc": "17 points"
+   "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
+   "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
+   "ts": 1797617415,
+   "desc": "20 points"
   },
   {
    "source": "HN",
@@ -3720,10 +3706,10 @@
   },
   {
    "source": "HN",
-   "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-   "url": "https://valuationvertigo.com",
-   "ts": 1797590015,
-   "desc": "14 points"
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "ts": 1797753106,
+   "desc": "13 points"
   },
   {
    "source": "HN",
@@ -3748,16 +3734,30 @@
   },
   {
    "source": "HN",
-   "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
-   "url": "https://p10node.org/manifesto/",
-   "ts": 1797583016,
+   "title": "FAA officials push for AI to take some air traffic control duties",
+   "url": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/",
+   "ts": 1797680947,
    "desc": "9 points"
   },
   {
    "source": "HN",
-   "title": "FAA officials push for AI to take some air traffic control duties",
-   "url": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/",
-   "ts": 1797680947,
+   "title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+   "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+   "ts": 1797617501,
+   "desc": "9 points"
+  },
+  {
+   "source": "HN",
+   "title": "Anthropic debates whether AI chatbot might deserve rights",
+   "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+   "ts": 1797710514,
+   "desc": "8 points"
+  },
+  {
+   "source": "HN",
+   "title": "Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027",
+   "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
+   "ts": 1797713073,
    "desc": "8 points"
   }
  ]
